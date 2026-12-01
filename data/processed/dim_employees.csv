@@ -1,0 +1,1471 @@
+EmployeeNumber,Age,AgeGroup,Gender,MaritalStatus,Education,EducationLabel,EducationField,DistanceFromHome,DistanceBand,BusinessTravel,NumCompaniesWorked,TotalWorkingYears,RoleKey,JobLevel,JobLevelLabel
+1,41,36-45,Female,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,8,8,10,2,Mid-Level
+2,49,46-55,Male,Married,1,Below College,Life Sciences,8,Moderate (6-15 mi),Travel_Frequently,1,10,8,2,Mid-Level
+4,37,36-45,Male,Single,2,College,Other,2,Near (1-5 mi),Travel_Rarely,6,7,4,1,Entry / Associate
+5,33,26-35,Female,Married,4,Master,Life Sciences,3,Near (1-5 mi),Travel_Frequently,1,8,8,1,Entry / Associate
+7,27,26-35,Male,Married,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,9,6,4,1,Entry / Associate
+8,32,26-35,Male,Single,2,College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,0,8,4,1,Entry / Associate
+10,59,56+,Female,Married,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,4,12,4,1,Entry / Associate
+11,30,26-35,Male,Divorced,1,Below College,Life Sciences,24,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+12,38,36-45,Male,Single,3,Bachelor,Life Sciences,23,Far (16+ mi),Travel_Frequently,0,10,6,3,Senior
+13,36,36-45,Male,Married,3,Bachelor,Medical,27,Far (16+ mi),Travel_Rarely,6,17,3,2,Mid-Level
+14,35,26-35,Male,Married,3,Bachelor,Medical,16,Far (16+ mi),Travel_Rarely,0,6,4,1,Entry / Associate
+15,29,26-35,Female,Single,2,College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,0,10,4,2,Mid-Level
+16,31,26-35,Male,Divorced,1,Below College,Life Sciences,26,Far (16+ mi),Travel_Rarely,1,5,8,1,Entry / Associate
+18,34,26-35,Male,Divorced,2,College,Medical,19,Far (16+ mi),Travel_Rarely,0,3,4,1,Entry / Associate
+19,28,26-35,Male,Single,3,Bachelor,Life Sciences,24,Far (16+ mi),Travel_Rarely,5,6,4,1,Entry / Associate
+20,29,26-35,Female,Divorced,4,Master,Life Sciences,21,Far (16+ mi),Travel_Rarely,1,10,6,3,Senior
+21,32,26-35,Male,Divorced,2,College,Life Sciences,5,Near (1-5 mi),Travel_Rarely,0,7,8,1,Entry / Associate
+22,22,18-25,Male,Divorced,2,College,Medical,16,Far (16+ mi),Non-Travel,1,1,4,1,Entry / Associate
+23,53,46-55,Female,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,2,31,9,4,Manager / Lead
+24,38,36-45,Male,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,5,6,8,1,Entry / Associate
+26,24,18-25,Female,Divorced,2,College,Other,11,Moderate (6-15 mi),Non-Travel,0,5,6,2,Mid-Level
+27,36,36-45,Male,Single,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,7,10,11,1,Entry / Associate
+28,34,26-35,Female,Single,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,0,13,7,3,Senior
+30,21,18-25,Male,Single,2,College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,1,0,8,1,Entry / Associate
+31,34,26-35,Male,Single,1,Below College,Medical,6,Moderate (6-15 mi),Travel_Rarely,2,8,8,1,Entry / Associate
+32,53,46-55,Female,Divorced,3,Bachelor,Other,5,Near (1-5 mi),Travel_Rarely,4,26,5,5,Director / Executive
+33,32,26-35,Female,Single,1,Below College,Life Sciences,16,Far (16+ mi),Travel_Frequently,1,10,8,1,Entry / Associate
+35,42,36-45,Male,Married,4,Master,Marketing,8,Moderate (6-15 mi),Travel_Rarely,0,10,10,2,Mid-Level
+36,44,36-45,Female,Married,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,3,24,3,3,Senior
+38,46,46-55,Female,Single,4,Master,Marketing,2,Near (1-5 mi),Travel_Rarely,3,22,9,5,Director / Executive
+39,33,26-35,Male,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,4,7,4,1,Entry / Associate
+40,44,36-45,Male,Married,4,Master,Other,10,Moderate (6-15 mi),Travel_Rarely,2,9,3,2,Mid-Level
+41,30,26-35,Male,Single,2,College,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,10,4,1,Entry / Associate
+42,39,36-45,Male,Married,3,Bachelor,Technical Degree,5,Near (1-5 mi),Travel_Rarely,3,19,11,2,Mid-Level
+45,24,18-25,Male,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,2,6,8,1,Entry / Associate
+46,43,36-45,Female,Divorced,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+47,50,46-55,Male,Married,2,College,Marketing,3,Near (1-5 mi),Travel_Rarely,1,3,11,1,Entry / Associate
+49,35,26-35,Female,Married,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+51,36,36-45,Female,Married,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Rarely,9,6,8,1,Entry / Associate
+52,33,26-35,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,2,10,10,2,Mid-Level
+53,35,26-35,Male,Divorced,2,College,Other,4,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+54,27,26-35,Female,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+55,26,26-35,Male,Single,3,Bachelor,Life Sciences,25,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+56,27,26-35,Male,Single,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Frequently,1,9,10,3,Senior
+57,30,26-35,Female,Single,2,College,Medical,1,Near (1-5 mi),Travel_Frequently,1,12,4,2,Mid-Level
+58,41,36-45,Female,Married,3,Bachelor,Technical Degree,12,Moderate (6-15 mi),Travel_Rarely,1,23,7,5,Director / Executive
+60,34,26-35,Male,Single,4,Master,Marketing,23,Far (16+ mi),Non-Travel,0,10,10,2,Mid-Level
+61,37,36-45,Male,Married,2,College,Life Sciences,19,Far (16+ mi),Travel_Rarely,4,8,8,1,Entry / Associate
+62,46,46-55,Male,Single,4,Master,Marketing,5,Near (1-5 mi),Travel_Frequently,4,14,10,2,Mid-Level
+63,35,26-35,Male,Married,1,Below College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+64,48,46-55,Male,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,9,23,4,3,Senior
+65,28,26-35,Male,Single,4,Master,Technical Degree,5,Near (1-5 mi),Travel_Rarely,1,2,4,1,Entry / Associate
+68,44,36-45,Female,Divorced,5,Doctor,Marketing,1,Near (1-5 mi),Travel_Rarely,5,9,10,2,Mid-Level
+70,35,26-35,Male,Married,2,College,Medical,11,Moderate (6-15 mi),Non-Travel,2,10,3,3,Senior
+72,26,26-35,Female,Married,3,Bachelor,Marketing,23,Far (16+ mi),Travel_Rarely,7,5,10,2,Mid-Level
+73,33,26-35,Female,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,15,7,3,Senior
+74,35,26-35,Male,Married,5,Doctor,Life Sciences,18,Far (16+ mi),Travel_Frequently,1,9,10,3,Senior
+75,35,26-35,Female,Married,4,Master,Medical,23,Far (16+ mi),Travel_Rarely,3,4,4,1,Entry / Associate
+76,31,26-35,Male,Divorced,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,3,10,4,2,Mid-Level
+77,37,36-45,Male,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,7,6,2,Mid-Level
+78,32,26-35,Male,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,9,6,2,Mid-Level
+79,38,36-45,Female,Single,5,Doctor,Life Sciences,29,Far (16+ mi),Travel_Frequently,1,10,4,2,Mid-Level
+80,50,46-55,Female,Divorced,2,College,Medical,7,Moderate (6-15 mi),Travel_Rarely,5,29,7,5,Director / Executive
+81,59,56+,Female,Single,3,Bachelor,Life Sciences,25,Far (16+ mi),Travel_Rarely,7,28,10,3,Senior
+83,36,36-45,Female,Divorced,3,Bachelor,Technical Degree,8,Moderate (6-15 mi),Travel_Rarely,1,17,3,3,Senior
+84,55,46-55,Female,Divorced,3,Bachelor,Medical,8,Moderate (6-15 mi),Travel_Rarely,2,21,5,4,Manager / Lead
+85,36,36-45,Male,Single,3,Bachelor,Life Sciences,11,Moderate (6-15 mi),Travel_Frequently,1,6,6,2,Mid-Level
+86,45,36-45,Male,Divorced,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,2,25,8,3,Senior
+88,35,26-35,Male,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Frequently,4,5,8,1,Entry / Associate
+90,36,36-45,Male,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,0,2,8,1,Entry / Associate
+91,59,56+,Female,Single,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Frequently,7,20,10,2,Mid-Level
+94,29,26-35,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+95,31,26-35,Male,Single,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+96,32,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,10,8,2,Mid-Level
+97,36,36-45,Female,Married,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,3,5,4,1,Entry / Associate
+98,31,26-35,Female,Single,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,11,6,2,Mid-Level
+100,35,26-35,Male,Single,4,Master,Marketing,1,Near (1-5 mi),Travel_Rarely,0,16,10,2,Mid-Level
+101,45,36-45,Male,Married,4,Master,Other,6,Moderate (6-15 mi),Travel_Rarely,4,17,7,3,Senior
+102,37,36-45,Male,Single,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,4,16,7,3,Senior
+103,46,46-55,Male,Divorced,2,College,Medical,5,Near (1-5 mi),Travel_Rarely,8,16,1,2,Mid-Level
+104,30,26-35,Male,Married,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,10,4,2,Mid-Level
+105,35,26-35,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+106,55,46-55,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,24,10,3,Senior
+107,38,36-45,Female,Divorced,3,Bachelor,Medical,6,Moderate (6-15 mi),Non-Travel,7,17,8,2,Mid-Level
+110,34,26-35,Male,Married,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,1,5,6,2,Mid-Level
+112,56,56+,Male,Single,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,4,37,6,3,Senior
+113,23,18-25,Male,Divorced,1,Below College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,3,3,11,1,Entry / Associate
+116,51,46-55,Male,Married,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,3,10,4,1,Entry / Associate
+117,30,26-35,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,11,3,2,Mid-Level
+118,46,46-55,Male,Single,2,College,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,9,10,3,Senior
+119,40,36-45,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,22,3,4,Manager / Lead
+120,51,46-55,Male,Single,4,Master,Marketing,21,Far (16+ mi),Travel_Rarely,0,11,10,2,Mid-Level
+121,30,26-35,Female,Divorced,2,College,Medical,4,Near (1-5 mi),Travel_Rarely,1,11,10,2,Mid-Level
+124,46,46-55,Male,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Frequently,2,21,3,3,Senior
+125,32,26-35,Male,Single,4,Master,Medical,6,Moderate (6-15 mi),Travel_Rarely,1,12,10,2,Mid-Level
+126,54,46-55,Female,Married,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Rarely,9,16,7,3,Senior
+128,24,18-25,Female,Married,2,College,Other,3,Near (1-5 mi),Travel_Rarely,0,4,10,2,Mid-Level
+129,28,26-35,Male,Married,3,Bachelor,Medical,4,Near (1-5 mi),Non-Travel,1,5,10,2,Mid-Level
+131,58,56+,Male,Single,4,Master,Medical,10,Moderate (6-15 mi),Travel_Rarely,0,38,10,4,Manager / Lead
+132,44,36-45,Male,Married,3,Bachelor,Medical,23,Far (16+ mi),Non-Travel,4,17,4,2,Mid-Level
+133,37,36-45,Male,Divorced,4,Master,Human Resources,6,Moderate (6-15 mi),Travel_Rarely,4,7,1,1,Entry / Associate
+134,32,26-35,Male,Single,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+137,20,18-25,Female,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Frequently,1,1,4,1,Entry / Associate
+138,34,26-35,Female,Single,4,Master,Other,6,Moderate (6-15 mi),Travel_Rarely,1,16,8,2,Mid-Level
+139,37,36-45,Male,Divorced,2,College,Life Sciences,2,Near (1-5 mi),Non-Travel,5,17,3,2,Mid-Level
+140,59,56+,Female,Married,4,Master,Human Resources,2,Near (1-5 mi),Non-Travel,9,30,2,5,Director / Executive
+141,50,46-55,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,3,28,7,5,Director / Executive
+142,25,18-25,Male,Single,3,Bachelor,Marketing,5,Near (1-5 mi),Travel_Rarely,1,6,10,2,Mid-Level
+143,25,18-25,Male,Married,1,Below College,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,2,8,1,Entry / Associate
+144,22,18-25,Female,Single,3,Bachelor,Medical,15,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+145,51,46-55,Female,Single,4,Master,Medical,1,Near (1-5 mi),Travel_Frequently,3,23,3,3,Senior
+147,34,26-35,Male,Single,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,9,4,2,Mid-Level
+148,54,46-55,Female,Single,3,Bachelor,Human Resources,26,Far (16+ mi),Non-Travel,2,23,2,4,Manager / Lead
+150,24,18-25,Male,Married,1,Below College,Life Sciences,18,Far (16+ mi),Travel_Rarely,0,6,4,1,Entry / Associate
+151,34,26-35,Female,Divorced,4,Master,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,6,12,8,2,Mid-Level
+152,37,36-45,Male,Single,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,2,12,10,3,Senior
+153,34,26-35,Female,Single,3,Bachelor,Medical,5,Near (1-5 mi),Travel_Rarely,2,14,5,3,Senior
+154,36,36-45,Female,Married,2,College,Technical Degree,11,Moderate (6-15 mi),Travel_Frequently,0,10,10,3,Senior
+155,36,36-45,Female,Divorced,2,College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,5,7,4,1,Entry / Associate
+158,43,36-45,Male,Married,2,College,Life Sciences,26,Far (16+ mi),Travel_Frequently,1,25,9,4,Manager / Lead
+159,30,26-35,Male,Divorced,3,Bachelor,Life Sciences,23,Far (16+ mi),Travel_Frequently,1,10,8,1,Entry / Associate
+160,33,26-35,Male,Married,2,College,Marketing,22,Far (16+ mi),Non-Travel,0,8,10,2,Mid-Level
+161,56,56+,Female,Married,4,Master,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,9,7,8,1,Entry / Associate
+162,51,46-55,Male,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,7,23,7,5,Director / Executive
+163,31,26-35,Male,Married,4,Master,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,4,12,10,2,Mid-Level
+164,26,26-35,Female,Married,3,Bachelor,Other,6,Moderate (6-15 mi),Travel_Rarely,1,5,8,1,Entry / Associate
+165,58,56+,Female,Married,4,Master,Medical,23,Far (16+ mi),Travel_Rarely,1,40,3,3,Senior
+167,19,18-25,Male,Single,1,Below College,Marketing,22,Far (16+ mi),Travel_Rarely,1,0,11,1,Entry / Associate
+169,22,18-25,Male,Married,1,Below College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,0,3,4,1,Entry / Associate
+170,49,46-55,Female,Married,4,Master,Medical,20,Far (16+ mi),Travel_Rarely,1,16,6,2,Mid-Level
+171,43,36-45,Female,Single,3,Bachelor,Medical,28,Far (16+ mi),Travel_Frequently,4,18,8,1,Entry / Associate
+174,50,46-55,Female,Single,3,Bachelor,Marketing,12,Moderate (6-15 mi),Travel_Frequently,4,16,10,3,Senior
+175,31,26-35,Female,Married,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Rarely,3,4,10,2,Mid-Level
+176,41,36-45,Male,Divorced,1,Below College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,3,12,10,3,Senior
+177,26,26-35,Female,Married,1,Below College,Life Sciences,25,Far (16+ mi),Travel_Rarely,1,8,1,1,Entry / Associate
+178,36,36-45,Male,Divorced,2,College,Medical,6,Moderate (6-15 mi),Travel_Rarely,6,7,6,2,Mid-Level
+179,51,46-55,Male,Single,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Frequently,2,18,6,3,Senior
+182,39,36-45,Female,Married,4,Master,Life Sciences,4,Near (1-5 mi),Travel_Rarely,4,17,10,2,Mid-Level
+183,25,18-25,Male,Married,3,Bachelor,Life Sciences,28,Far (16+ mi),Travel_Rarely,2,6,10,2,Mid-Level
+184,30,26-35,Male,Married,3,Bachelor,Human Resources,9,Moderate (6-15 mi),Travel_Rarely,0,12,1,2,Mid-Level
+190,32,26-35,Female,Single,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,7,10,4,1,Entry / Associate
+192,45,36-45,Male,Single,3,Bachelor,Medical,29,Far (16+ mi),Travel_Rarely,5,9,8,1,Entry / Associate
+193,38,36-45,Female,Single,5,Doctor,Technical Degree,3,Near (1-5 mi),Travel_Rarely,3,19,8,2,Mid-Level
+194,30,26-35,Female,Single,3,Bachelor,Life Sciences,18,Far (16+ mi),Travel_Rarely,1,5,8,1,Entry / Associate
+195,32,26-35,Male,Divorced,2,College,Medical,9,Moderate (6-15 mi),Travel_Frequently,0,9,10,2,Mid-Level
+197,30,26-35,Female,Divorced,3,Bachelor,Technical Degree,5,Near (1-5 mi),Travel_Rarely,5,8,8,1,Entry / Associate
+198,30,26-35,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,0,6,4,1,Entry / Associate
+199,41,36-45,Male,Divorced,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,4,21,5,4,Manager / Lead
+200,41,36-45,Male,Married,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,2,7,4,1,Entry / Associate
+201,19,18-25,Female,Single,1,Below College,Medical,3,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+202,40,36-45,Female,Divorced,3,Bachelor,Medical,26,Far (16+ mi),Travel_Frequently,1,20,8,2,Mid-Level
+204,35,26-35,Male,Married,5,Doctor,Marketing,1,Near (1-5 mi),Travel_Rarely,1,10,10,3,Senior
+205,53,46-55,Male,Married,2,College,Marketing,6,Moderate (6-15 mi),Travel_Rarely,2,13,11,2,Mid-Level
+206,45,36-45,Male,Divorced,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,8,20,4,2,Mid-Level
+207,32,26-35,Female,Single,3,Bachelor,Marketing,8,Moderate (6-15 mi),Travel_Frequently,1,9,10,3,Senior
+208,29,26-35,Male,Married,1,Below College,Technical Degree,1,Near (1-5 mi),Non-Travel,1,10,6,2,Mid-Level
+211,51,46-55,Male,Married,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,2,10,6,2,Mid-Level
+214,58,56+,Female,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,4,9,8,1,Entry / Associate
+215,40,36-45,Male,Married,4,Master,Marketing,4,Near (1-5 mi),Travel_Rarely,7,15,10,3,Senior
+216,34,26-35,Female,Married,4,Master,Marketing,2,Near (1-5 mi),Travel_Frequently,6,6,11,1,Entry / Associate
+217,22,18-25,Male,Married,1,Below College,Medical,19,Far (16+ mi),Travel_Rarely,1,2,8,1,Entry / Associate
+218,27,26-35,Male,Divorced,3,Bachelor,Medical,9,Moderate (6-15 mi),Non-Travel,6,6,8,1,Entry / Associate
+221,28,26-35,Male,Married,3,Bachelor,Medical,21,Far (16+ mi),Travel_Rarely,1,5,8,1,Entry / Associate
+223,57,56+,Male,Divorced,2,College,Life Sciences,24,Far (16+ mi),Travel_Rarely,3,12,3,3,Senior
+224,27,26-35,Male,Divorced,3,Bachelor,Medical,3,Near (1-5 mi),Non-Travel,1,1,8,1,Entry / Associate
+226,50,46-55,Female,Single,3,Bachelor,Life Sciences,11,Moderate (6-15 mi),Travel_Rarely,3,21,5,5,Director / Executive
+227,41,36-45,Male,Divorced,3,Bachelor,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,4,13,8,1,Entry / Associate
+228,30,26-35,Female,Married,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,2,12,10,3,Senior
+230,38,36-45,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,12,10,2,Mid-Level
+231,32,26-35,Male,Single,5,Doctor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,3,8,8,1,Entry / Associate
+233,27,26-35,Male,Married,3,Bachelor,Technical Degree,17,Far (16+ mi),Travel_Rarely,0,6,8,1,Entry / Associate
+235,19,18-25,Female,Single,1,Below College,Technical Degree,1,Near (1-5 mi),Travel_Frequently,0,1,11,1,Entry / Associate
+238,36,36-45,Male,Single,2,College,Medical,3,Near (1-5 mi),Travel_Frequently,4,13,4,1,Entry / Associate
+239,30,26-35,Male,Divorced,3,Bachelor,Medical,9,Moderate (6-15 mi),Non-Travel,1,12,4,2,Mid-Level
+240,45,36-45,Female,Divorced,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,4,9,10,2,Mid-Level
+241,56,56+,Female,Divorced,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,4,19,8,1,Entry / Associate
+242,33,26-35,Male,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,4,8,1,Entry / Associate
+243,19,18-25,Male,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+244,46,46-55,Female,Divorced,2,College,Marketing,1,Near (1-5 mi),Travel_Rarely,1,24,10,3,Senior
+245,38,36-45,Female,Single,2,College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,2,4,1,Entry / Associate
+246,31,26-35,Female,Married,1,Below College,Medical,12,Moderate (6-15 mi),Travel_Rarely,8,7,8,1,Entry / Associate
+247,34,26-35,Female,Single,2,College,Medical,27,Far (16+ mi),Travel_Rarely,2,9,8,1,Entry / Associate
+248,41,36-45,Female,Single,2,College,Marketing,20,Far (16+ mi),Travel_Rarely,1,4,11,1,Entry / Associate
+249,50,46-55,Male,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,2,5,4,1,Entry / Associate
+250,53,46-55,Female,Divorced,2,College,Medical,13,Moderate (6-15 mi),Travel_Rarely,1,5,6,2,Mid-Level
+252,33,26-35,Female,Married,3,Bachelor,Medical,14,Moderate (6-15 mi),Travel_Rarely,1,8,8,1,Entry / Associate
+253,40,36-45,Female,Married,1,Below College,Medical,4,Near (1-5 mi),Travel_Rarely,1,21,5,5,Director / Executive
+254,55,46-55,Male,Single,4,Master,Medical,14,Moderate (6-15 mi),Travel_Rarely,8,36,7,5,Director / Executive
+256,34,26-35,Male,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,10,6,2,Mid-Level
+258,51,46-55,Female,Single,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,3,21,3,4,Manager / Lead
+259,52,46-55,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,34,5,5,Director / Executive
+260,27,26-35,Female,Single,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,7,8,1,Entry / Associate
+261,35,26-35,Male,Married,2,College,Life Sciences,23,Far (16+ mi),Travel_Rarely,3,8,6,2,Mid-Level
+262,43,36-45,Male,Divorced,3,Bachelor,Medical,7,Moderate (6-15 mi),Non-Travel,4,7,8,1,Entry / Associate
+264,45,36-45,Male,Married,2,College,Medical,2,Near (1-5 mi),Non-Travel,9,22,5,4,Manager / Lead
+267,37,36-45,Male,Married,3,Bachelor,Life Sciences,21,Far (16+ mi),Travel_Rarely,1,8,8,1,Entry / Associate
+269,35,26-35,Female,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Frequently,5,10,4,2,Mid-Level
+270,42,36-45,Female,Divorced,2,College,Medical,21,Far (16+ mi),Non-Travel,2,11,6,2,Mid-Level
+271,38,36-45,Male,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,9,14,6,2,Mid-Level
+273,38,36-45,Male,Married,3,Bachelor,Technical Degree,29,Far (16+ mi),Travel_Rarely,3,9,6,2,Mid-Level
+274,27,26-35,Male,Married,1,Below College,Technical Degree,1,Near (1-5 mi),Travel_Frequently,5,6,6,2,Mid-Level
+275,49,46-55,Male,Divorced,4,Master,Life Sciences,18,Far (16+ mi),Non-Travel,1,7,6,2,Mid-Level
+277,34,26-35,Male,Divorced,4,Master,Medical,10,Moderate (6-15 mi),Travel_Frequently,1,5,8,1,Entry / Associate
+281,40,36-45,Male,Married,2,College,Medical,19,Far (16+ mi),Travel_Rarely,8,15,4,2,Mid-Level
+282,38,36-45,Male,Married,1,Below College,Medical,29,Far (16+ mi),Travel_Rarely,7,17,3,2,Mid-Level
+283,29,26-35,Female,Married,3,Bachelor,Marketing,27,Far (16+ mi),Travel_Rarely,1,10,10,3,Senior
+284,22,18-25,Male,Divorced,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,1,4,8,1,Entry / Associate
+286,36,36-45,Female,Single,1,Below College,Medical,18,Far (16+ mi),Travel_Frequently,1,8,4,1,Entry / Associate
+287,40,36-45,Male,Married,5,Doctor,Life Sciences,9,Moderate (6-15 mi),Non-Travel,9,5,3,2,Mid-Level
+288,46,46-55,Male,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,7,17,3,3,Senior
+291,32,26-35,Male,Married,4,Master,Medical,4,Near (1-5 mi),Travel_Rarely,1,14,10,3,Senior
+292,30,26-35,Male,Single,1,Below College,Life Sciences,1,Near (1-5 mi),Non-Travel,1,12,6,3,Senior
+293,27,26-35,Female,Single,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Frequently,1,7,10,2,Mid-Level
+296,51,46-55,Male,Married,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,5,16,7,3,Senior
+297,30,26-35,Female,Single,3,Bachelor,Technical Degree,3,Near (1-5 mi),Travel_Rarely,5,8,8,1,Entry / Associate
+298,41,36-45,Female,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,3,16,9,3,Senior
+299,30,26-35,Female,Single,4,Master,Marketing,26,Far (16+ mi),Travel_Frequently,5,9,10,2,Mid-Level
+300,29,26-35,Male,Single,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,0,7,8,1,Entry / Associate
+302,45,36-45,Female,Single,3,Bachelor,Medical,6,Moderate (6-15 mi),Non-Travel,6,23,10,3,Senior
+303,54,46-55,Female,Married,3,Bachelor,Marketing,3,Near (1-5 mi),Travel_Rarely,2,16,10,2,Mid-Level
+304,36,36-45,Male,Single,2,College,Life Sciences,5,Near (1-5 mi),Travel_Rarely,8,16,4,2,Mid-Level
+305,33,26-35,Female,Married,4,Master,Medical,4,Near (1-5 mi),Travel_Rarely,6,7,8,1,Entry / Associate
+306,37,36-45,Male,Divorced,3,Bachelor,Other,11,Moderate (6-15 mi),Travel_Frequently,1,10,7,3,Senior
+307,38,36-45,Male,Divorced,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,0,17,10,3,Senior
+308,31,26-35,Male,Married,4,Master,Medical,1,Near (1-5 mi),Non-Travel,0,6,6,2,Mid-Level
+309,59,56+,Male,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,3,7,8,1,Entry / Associate
+311,37,36-45,Male,Divorced,4,Master,Marketing,4,Near (1-5 mi),Travel_Frequently,4,13,11,1,Entry / Associate
+312,29,26-35,Female,Married,1,Below College,Medical,1,Near (1-5 mi),Travel_Frequently,1,11,10,3,Senior
+314,35,26-35,Female,Single,3,Bachelor,Marketing,1,Near (1-5 mi),Travel_Frequently,1,10,10,3,Senior
+315,29,26-35,Male,Single,1,Below College,Medical,18,Far (16+ mi),Travel_Rarely,1,4,8,1,Entry / Associate
+316,52,46-55,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,7,6,4,1,Entry / Associate
+319,42,36-45,Male,Married,2,College,Technical Degree,4,Near (1-5 mi),Travel_Rarely,1,22,5,5,Director / Executive
+321,59,56+,Male,Married,2,College,Medical,6,Moderate (6-15 mi),Travel_Rarely,8,7,1,1,Entry / Associate
+323,50,46-55,Female,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,3,32,9,5,Director / Executive
+325,33,26-35,Male,Married,3,Bachelor,Medical,14,Moderate (6-15 mi),Travel_Rarely,5,8,4,1,Entry / Associate
+327,43,36-45,Female,Married,3,Bachelor,Marketing,16,Far (16+ mi),Travel_Rarely,5,22,9,4,Manager / Lead
+328,33,26-35,Female,Married,2,College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,7,13,4,1,Entry / Associate
+329,52,46-55,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Non-Travel,1,33,9,5,Director / Executive
+330,32,26-35,Female,Married,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,2,6,11,1,Entry / Associate
+331,32,26-35,Male,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,4,4,1,Entry / Associate
+332,39,36-45,Female,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,7,7,4,1,Entry / Associate
+333,32,26-35,Male,Married,4,Master,Marketing,26,Far (16+ mi),Non-Travel,0,4,10,2,Mid-Level
+334,41,36-45,Male,Divorced,2,College,Life Sciences,19,Far (16+ mi),Travel_Rarely,2,17,8,2,Mid-Level
+335,40,36-45,Male,Divorced,2,College,Technical Degree,24,Far (16+ mi),Travel_Rarely,1,9,8,2,Mid-Level
+336,45,36-45,Male,Married,3,Bachelor,Other,1,Near (1-5 mi),Travel_Rarely,0,25,5,5,Director / Executive
+337,31,26-35,Male,Divorced,4,Master,Medical,3,Near (1-5 mi),Travel_Frequently,9,9,7,3,Senior
+338,33,26-35,Female,Married,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Rarely,1,2,8,1,Entry / Associate
+339,34,26-35,Male,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,6,13,6,2,Mid-Level
+340,37,36-45,Female,Married,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,2,17,8,1,Entry / Associate
+341,45,36-45,Male,Married,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,4,9,6,2,Mid-Level
+342,37,36-45,Male,Divorced,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Frequently,6,17,6,3,Senior
+343,39,36-45,Female,Single,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Frequently,0,20,3,3,Senior
+346,29,26-35,Male,Single,3,Bachelor,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+347,42,36-45,Female,Single,2,College,Life Sciences,17,Far (16+ mi),Travel_Rarely,3,10,8,2,Mid-Level
+349,29,26-35,Male,Divorced,2,College,Marketing,20,Far (16+ mi),Travel_Rarely,2,10,10,2,Mid-Level
+350,25,18-25,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,5,6,2,Mid-Level
+351,42,36-45,Female,Divorced,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,0,10,4,1,Entry / Associate
+352,40,36-45,Male,Divorced,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,0,22,7,5,Director / Executive
+353,51,46-55,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+355,31,26-35,Male,Single,2,College,Medical,29,Far (16+ mi),Travel_Frequently,0,6,4,1,Entry / Associate
+359,32,26-35,Male,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,5,4,1,Entry / Associate
+361,38,36-45,Male,Married,2,College,Life Sciences,2,Near (1-5 mi),Non-Travel,3,13,10,2,Mid-Level
+362,32,26-35,Male,Single,1,Below College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,4,9,4,2,Mid-Level
+363,46,46-55,Female,Married,3,Bachelor,Technical Degree,2,Near (1-5 mi),Travel_Rarely,3,28,9,4,Manager / Lead
+364,28,26-35,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,2,5,4,1,Entry / Associate
+366,29,26-35,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,2,10,10,2,Mid-Level
+367,31,26-35,Male,Married,3,Bachelor,Medical,23,Far (16+ mi),Travel_Rarely,0,10,3,2,Mid-Level
+369,25,18-25,Male,Divorced,2,College,Life Sciences,5,Near (1-5 mi),Non-Travel,1,6,3,2,Mid-Level
+372,45,36-45,Male,Married,2,College,Medical,20,Far (16+ mi),Travel_Rarely,0,21,3,4,Manager / Lead
+373,36,36-45,Male,Married,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,0,16,4,1,Entry / Associate
+374,55,46-55,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,0,37,5,5,Director / Executive
+376,47,46-55,Male,Married,4,Master,Life Sciences,29,Far (16+ mi),Non-Travel,1,10,5,3,Senior
+377,28,26-35,Male,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,5,8,1,Entry / Associate
+378,37,36-45,Male,Married,4,Master,Medical,6,Moderate (6-15 mi),Travel_Rarely,4,7,10,2,Mid-Level
+379,21,18-25,Male,Single,2,College,Medical,3,Near (1-5 mi),Travel_Rarely,1,3,8,1,Entry / Associate
+380,37,36-45,Female,Divorced,4,Master,Medical,1,Near (1-5 mi),Non-Travel,2,15,7,3,Senior
+381,35,26-35,Female,Divorced,3,Bachelor,Life Sciences,22,Far (16+ mi),Travel_Rarely,7,10,5,3,Senior
+382,38,36-45,Female,Divorced,2,College,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,8,10,2,Mid-Level
+384,26,26-35,Female,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,6,6,2,Mid-Level
+385,50,46-55,Male,Divorced,1,Below College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,3,28,7,5,Director / Executive
+386,53,46-55,Male,Married,4,Master,Medical,3,Near (1-5 mi),Travel_Rarely,3,21,7,4,Manager / Lead
+387,42,36-45,Male,Married,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,20,10,2,Mid-Level
+388,29,26-35,Male,Single,2,College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,10,10,2,Mid-Level
+389,55,46-55,Male,Married,2,College,Technical Degree,20,Far (16+ mi),Travel_Rarely,3,12,4,2,Mid-Level
+390,26,26-35,Male,Married,2,College,Medical,11,Moderate (6-15 mi),Travel_Frequently,1,5,3,2,Mid-Level
+391,37,36-45,Female,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,17,8,1,Entry / Associate
+392,44,36-45,Male,Divorced,3,Bachelor,Life Sciences,24,Far (16+ mi),Travel_Frequently,3,19,4,1,Entry / Associate
+393,38,36-45,Male,Divorced,4,Master,Life Sciences,23,Far (16+ mi),Travel_Rarely,9,10,3,2,Mid-Level
+394,26,26-35,Male,Divorced,4,Master,Medical,16,Far (16+ mi),Travel_Rarely,2,5,4,1,Entry / Associate
+395,28,26-35,Female,Single,2,College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,5,8,1,Entry / Associate
+396,49,46-55,Female,Single,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,9,22,7,5,Director / Executive
+397,36,36-45,Male,Single,3,Bachelor,Technical Degree,3,Near (1-5 mi),Travel_Rarely,4,10,8,2,Mid-Level
+399,31,26-35,Female,Divorced,3,Bachelor,Marketing,5,Near (1-5 mi),Travel_Frequently,1,2,11,1,Entry / Associate
+401,26,26-35,Male,Single,4,Master,Marketing,4,Near (1-5 mi),Travel_Rarely,1,8,10,2,Mid-Level
+403,37,36-45,Male,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Frequently,1,4,8,1,Entry / Associate
+404,42,36-45,Female,Married,3,Bachelor,Marketing,26,Far (16+ mi),Travel_Frequently,5,23,10,4,Manager / Lead
+405,18,18-25,Male,Single,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,1,0,4,1,Entry / Associate
+406,35,26-35,Male,Married,3,Bachelor,Marketing,16,Far (16+ mi),Travel_Rarely,0,12,10,3,Senior
+407,36,36-45,Male,Married,4,Master,Life Sciences,18,Far (16+ mi),Travel_Frequently,4,4,4,1,Entry / Associate
+408,51,46-55,Male,Divorced,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,5,13,6,2,Mid-Level
+410,41,36-45,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,22,9,4,Manager / Lead
+411,18,18-25,Female,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,0,11,1,Entry / Associate
+412,28,26-35,Male,Single,2,College,Medical,16,Far (16+ mi),Travel_Rarely,0,9,3,2,Mid-Level
+416,31,26-35,Male,Married,3,Bachelor,Technical Degree,7,Moderate (6-15 mi),Travel_Rarely,4,10,10,2,Mid-Level
+417,39,36-45,Male,Divorced,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,0,19,3,3,Senior
+419,36,36-45,Female,Married,4,Master,Life Sciences,24,Far (16+ mi),Non-Travel,7,11,4,2,Mid-Level
+420,32,26-35,Male,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,13,10,2,Mid-Level
+421,38,36-45,Female,Married,2,College,Life Sciences,25,Far (16+ mi),Travel_Rarely,3,19,7,3,Senior
+422,58,56+,Male,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Non-Travel,2,12,3,2,Mid-Level
+423,31,26-35,Male,Married,4,Master,Technical Degree,5,Near (1-5 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+424,31,26-35,Male,Married,3,Bachelor,Human Resources,2,Near (1-5 mi),Travel_Rarely,3,9,1,2,Mid-Level
+425,45,36-45,Male,Divorced,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,24,4,3,Senior
+426,31,26-35,Male,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,3,8,1,Entry / Associate
+428,33,26-35,Female,Married,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Frequently,6,12,5,3,Senior
+429,39,36-45,Male,Married,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,21,5,4,Manager / Lead
+430,43,36-45,Female,Single,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,0,9,4,1,Entry / Associate
+431,49,46-55,Female,Single,2,College,Technical Degree,1,Near (1-5 mi),Travel_Rarely,7,25,3,4,Manager / Lead
+433,52,46-55,Male,Married,4,Master,Medical,8,Moderate (6-15 mi),Travel_Rarely,2,11,8,2,Mid-Level
+434,27,26-35,Female,Single,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,1,4,8,1,Entry / Associate
+436,32,26-35,Female,Married,2,College,Technical Degree,8,Moderate (6-15 mi),Travel_Rarely,1,13,10,2,Mid-Level
+437,27,26-35,Male,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,5,10,2,Mid-Level
+438,31,26-35,Male,Divorced,3,Bachelor,Marketing,7,Moderate (6-15 mi),Travel_Rarely,4,13,10,2,Mid-Level
+439,32,26-35,Female,Single,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,7,10,8,2,Mid-Level
+440,28,26-35,Male,Married,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,5,5,8,1,Entry / Associate
+441,30,26-35,Female,Married,2,College,Medical,28,Far (16+ mi),Travel_Rarely,1,11,8,2,Mid-Level
+442,31,26-35,Female,Married,2,College,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,10,6,3,Senior
+444,39,36-45,Male,Married,2,College,Medical,7,Moderate (6-15 mi),Travel_Frequently,1,21,5,5,Director / Executive
+445,39,36-45,Female,Married,2,College,Medical,3,Near (1-5 mi),Travel_Rarely,4,12,10,2,Mid-Level
+446,33,26-35,Male,Single,3,Bachelor,Marketing,10,Moderate (6-15 mi),Travel_Frequently,3,9,10,2,Mid-Level
+447,47,46-55,Male,Married,5,Doctor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,4,21,7,5,Director / Executive
+448,43,36-45,Female,Divorced,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,1,9,4,2,Mid-Level
+449,27,26-35,Male,Married,1,Below College,Marketing,1,Near (1-5 mi),Non-Travel,0,6,10,2,Mid-Level
+450,54,46-55,Female,Single,4,Master,Life Sciences,20,Far (16+ mi),Travel_Frequently,3,20,8,2,Mid-Level
+451,43,36-45,Female,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,8,10,3,3,Senior
+452,45,36-45,Male,Married,4,Master,Other,8,Moderate (6-15 mi),Travel_Rarely,9,12,8,2,Mid-Level
+453,40,36-45,Male,Married,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,2,6,10,2,Mid-Level
+454,29,26-35,Male,Married,4,Master,Other,8,Moderate (6-15 mi),Travel_Rarely,1,7,4,1,Entry / Associate
+455,29,26-35,Male,Single,5,Doctor,Other,9,Moderate (6-15 mi),Travel_Rarely,0,4,4,1,Entry / Associate
+456,30,26-35,Female,Divorced,3,Bachelor,Marketing,5,Near (1-5 mi),Travel_Rarely,1,10,10,2,Mid-Level
+458,27,26-35,Female,Married,4,Master,Marketing,8,Moderate (6-15 mi),Travel_Rarely,1,8,10,2,Mid-Level
+460,37,36-45,Male,Divorced,2,College,Medical,5,Near (1-5 mi),Travel_Rarely,7,8,6,2,Mid-Level
+461,38,36-45,Male,Divorced,2,College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,0,12,7,3,Senior
+462,31,26-35,Female,Single,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,11,6,3,Senior
+463,29,26-35,Female,Divorced,1,Below College,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,7,10,2,Mid-Level
+464,35,26-35,Male,Single,4,Master,Technical Degree,5,Near (1-5 mi),Travel_Rarely,0,17,6,3,Senior
+465,23,18-25,Male,Divorced,1,Below College,Life Sciences,26,Far (16+ mi),Travel_Rarely,1,4,8,1,Entry / Associate
+466,41,36-45,Male,Single,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,6,8,6,2,Mid-Level
+467,47,46-55,Male,Single,1,Below College,Medical,4,Near (1-5 mi),Travel_Frequently,3,5,11,2,Mid-Level
+468,42,36-45,Female,Single,5,Doctor,Life Sciences,23,Far (16+ mi),Travel_Rarely,2,16,7,4,Manager / Lead
+469,29,26-35,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Non-Travel,1,4,10,2,Mid-Level
+470,42,36-45,Male,Divorced,1,Below College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,0,4,1,1,Entry / Associate
+471,32,26-35,Female,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,1,8,4,1,Entry / Associate
+473,48,46-55,Female,Married,1,Below College,Medical,29,Far (16+ mi),Travel_Rarely,3,15,9,3,Senior
+474,37,36-45,Male,Divorced,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,4,13,8,2,Mid-Level
+475,30,26-35,Female,Married,2,College,Technical Degree,25,Far (16+ mi),Non-Travel,7,4,10,2,Mid-Level
+476,26,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,8,10,2,Mid-Level
+477,42,36-45,Male,Single,4,Master,Other,2,Near (1-5 mi),Travel_Rarely,3,14,3,2,Mid-Level
+478,21,18-25,Female,Single,1,Below College,Technical Degree,1,Near (1-5 mi),Travel_Frequently,1,3,11,1,Entry / Associate
+479,36,36-45,Female,Single,5,Doctor,Medical,1,Near (1-5 mi),Non-Travel,4,7,10,2,Mid-Level
+481,36,36-45,Male,Married,4,Master,Medical,3,Near (1-5 mi),Travel_Frequently,4,16,10,3,Senior
+482,57,56+,Male,Married,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,2,15,3,2,Mid-Level
+483,40,36-45,Female,Married,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,3,10,4,1,Entry / Associate
+484,21,18-25,Male,Single,2,College,Medical,9,Moderate (6-15 mi),Non-Travel,1,3,11,1,Entry / Associate
+485,33,26-35,Female,Single,3,Bachelor,Marketing,5,Near (1-5 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+486,37,36-45,Female,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,6,17,4,1,Entry / Associate
+487,46,46-55,Female,Married,4,Master,Medical,7,Moderate (6-15 mi),Non-Travel,2,7,6,2,Mid-Level
+488,41,36-45,Male,Single,3,Bachelor,Marketing,4,Near (1-5 mi),Travel_Frequently,1,8,10,2,Mid-Level
+491,50,46-55,Male,Single,3,Bachelor,Technical Degree,10,Moderate (6-15 mi),Travel_Rarely,6,20,3,3,Senior
+492,40,36-45,Male,Married,2,College,Marketing,22,Far (16+ mi),Travel_Rarely,2,8,10,2,Mid-Level
+493,31,26-35,Male,Single,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,0,3,8,1,Entry / Associate
+494,21,18-25,Female,Single,3,Bachelor,Life Sciences,12,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+495,29,26-35,Male,Single,3,Bachelor,Life Sciences,23,Far (16+ mi),Travel_Rarely,9,6,8,1,Entry / Associate
+496,35,26-35,Male,Single,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,9,10,3,2,Mid-Level
+497,27,26-35,Male,Divorced,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+498,28,26-35,Male,Single,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,7,10,2,Mid-Level
+499,49,46-55,Male,Single,3,Bachelor,Other,7,Moderate (6-15 mi),Travel_Rarely,8,26,3,3,Senior
+500,51,46-55,Female,Married,2,College,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,4,18,10,2,Mid-Level
+501,36,36-45,Female,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,4,6,8,1,Entry / Associate
+502,34,26-35,Male,Single,3,Bachelor,Marketing,19,Far (16+ mi),Non-Travel,8,9,10,2,Mid-Level
+505,55,46-55,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,2,30,5,4,Manager / Lead
+507,24,18-25,Female,Divorced,4,Master,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,5,10,2,Mid-Level
+508,30,26-35,Male,Married,1,Below College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+510,26,26-35,Male,Single,1,Below College,Technical Degree,3,Near (1-5 mi),Travel_Frequently,0,7,8,1,Entry / Associate
+511,22,18-25,Female,Married,3,Bachelor,Medical,11,Moderate (6-15 mi),Travel_Rarely,1,2,8,1,Entry / Associate
+513,36,36-45,Male,Married,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,1,10,10,3,Senior
+514,30,26-35,Male,Single,3,Bachelor,Technical Degree,4,Near (1-5 mi),Travel_Frequently,9,3,8,1,Entry / Associate
+515,37,36-45,Female,Divorced,3,Bachelor,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,1,18,4,1,Entry / Associate
+516,40,36-45,Female,Divorced,2,College,Marketing,2,Near (1-5 mi),Travel_Rarely,7,8,10,2,Mid-Level
+517,42,36-45,Female,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,8,4,1,Entry / Associate
+518,37,36-45,Male,Single,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,2,18,6,2,Mid-Level
+520,43,36-45,Male,Divorced,3,Bachelor,Life Sciences,12,Moderate (6-15 mi),Travel_Rarely,1,25,7,4,Manager / Lead
+521,40,36-45,Female,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,6,20,4,2,Mid-Level
+522,54,46-55,Male,Married,2,College,Medical,5,Near (1-5 mi),Travel_Rarely,4,24,7,5,Director / Executive
+523,34,26-35,Female,Married,4,Master,Marketing,4,Near (1-5 mi),Non-Travel,9,6,10,2,Mid-Level
+524,31,26-35,Female,Married,2,College,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,13,6,2,Mid-Level
+525,43,36-45,Male,Married,3,Bachelor,Medical,21,Far (16+ mi),Travel_Frequently,7,8,4,1,Entry / Associate
+526,43,36-45,Female,Divorced,4,Master,Other,8,Moderate (6-15 mi),Travel_Rarely,4,8,3,2,Mid-Level
+527,25,18-25,Female,Single,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,5,10,2,Mid-Level
+529,37,36-45,Female,Married,5,Doctor,Medical,25,Far (16+ mi),Non-Travel,3,15,8,2,Mid-Level
+530,31,26-35,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,4,4,1,Entry / Associate
+531,39,36-45,Male,Divorced,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,21,5,5,Director / Executive
+532,56,56+,Female,Married,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Frequently,9,36,10,4,Manager / Lead
+533,30,26-35,Female,Single,3,Bachelor,Technical Degree,12,Moderate (6-15 mi),Travel_Rarely,0,6,10,2,Mid-Level
+534,41,36-45,Male,Married,3,Bachelor,Marketing,1,Near (1-5 mi),Travel_Rarely,1,10,10,3,Senior
+536,28,26-35,Male,Divorced,2,College,Medical,17,Far (16+ mi),Travel_Rarely,1,10,4,2,Mid-Level
+538,25,18-25,Male,Married,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,5,6,4,1,Entry / Associate
+543,52,46-55,Male,Married,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,2,28,6,3,Senior
+544,45,36-45,Male,Married,2,College,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,3,8,8,1,Entry / Associate
+546,52,46-55,Female,Married,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,2,31,5,4,Manager / Lead
+547,42,36-45,Female,Divorced,2,College,Life Sciences,29,Far (16+ mi),Travel_Frequently,2,19,8,2,Mid-Level
+548,30,26-35,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,2,11,6,2,Mid-Level
+549,60,56+,Female,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,5,33,5,5,Director / Executive
+550,46,46-55,Female,Divorced,3,Bachelor,Medical,18,Far (16+ mi),Travel_Rarely,2,19,6,2,Mid-Level
+551,42,36-45,Female,Married,4,Master,Technical Degree,28,Far (16+ mi),Travel_Frequently,0,7,3,2,Mid-Level
+554,24,18-25,Female,Single,1,Below College,Technical Degree,1,Near (1-5 mi),Travel_Rarely,1,6,11,1,Entry / Associate
+555,34,26-35,Female,Divorced,2,College,Marketing,6,Moderate (6-15 mi),Travel_Frequently,0,3,11,1,Entry / Associate
+556,38,36-45,Male,Married,2,College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,1,4,1,Entry / Associate
+558,40,36-45,Female,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,21,9,5,Director / Executive
+560,26,26-35,Female,Divorced,3,Bachelor,Life Sciences,23,Far (16+ mi),Travel_Rarely,1,3,8,1,Entry / Associate
+562,30,26-35,Male,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Non-Travel,4,9,4,1,Entry / Associate
+564,29,26-35,Male,Married,4,Master,Medical,3,Near (1-5 mi),Travel_Rarely,1,10,7,3,Senior
+565,29,26-35,Female,Married,5,Doctor,Technical Degree,25,Far (16+ mi),Travel_Rarely,5,6,8,1,Entry / Associate
+566,19,18-25,Male,Single,2,College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,1,1,1,1,Entry / Associate
+567,30,26-35,Female,Married,4,Master,Other,22,Far (16+ mi),Non-Travel,0,10,10,3,Senior
+568,57,56+,Male,Divorced,3,Bachelor,Marketing,29,Far (16+ mi),Travel_Rarely,3,32,9,4,Manager / Lead
+569,50,46-55,Male,Married,4,Master,Life Sciences,29,Far (16+ mi),Travel_Rarely,0,28,5,4,Manager / Lead
+571,30,26-35,Female,Single,3,Bachelor,Medical,2,Near (1-5 mi),Non-Travel,0,12,4,1,Entry / Associate
+573,60,56+,Female,Married,3,Bachelor,Marketing,28,Far (16+ mi),Travel_Frequently,4,22,10,3,Senior
+574,47,46-55,Female,Divorced,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,5,20,6,2,Mid-Level
+575,46,46-55,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,6,26,7,4,Manager / Lead
+577,35,26-35,Male,Single,3,Bachelor,Life Sciences,22,Far (16+ mi),Travel_Rarely,0,6,4,1,Entry / Associate
+578,54,46-55,Female,Single,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,7,19,4,2,Mid-Level
+579,34,26-35,Male,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,3,14,8,1,Entry / Associate
+580,46,46-55,Female,Married,3,Bachelor,Marketing,10,Moderate (6-15 mi),Travel_Rarely,2,15,10,3,Senior
+581,31,26-35,Male,Divorced,1,Below College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,13,6,3,Senior
+582,33,26-35,Male,Married,1,Below College,Medical,15,Moderate (6-15 mi),Travel_Rarely,7,15,5,3,Senior
+584,33,26-35,Male,Divorced,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Rarely,7,8,4,1,Entry / Associate
+585,30,26-35,Male,Single,1,Below College,Marketing,7,Moderate (6-15 mi),Travel_Rarely,0,4,11,1,Entry / Associate
+586,35,26-35,Male,Married,3,Bachelor,Life Sciences,16,Far (16+ mi),Travel_Rarely,4,10,3,3,Senior
+587,31,26-35,Male,Married,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Frequently,3,12,3,3,Senior
+590,34,26-35,Female,Divorced,3,Bachelor,Human Resources,23,Far (16+ mi),Travel_Frequently,9,11,1,3,Senior
+591,42,36-45,Male,Married,2,College,Other,5,Near (1-5 mi),Travel_Frequently,4,8,4,1,Entry / Associate
+592,36,36-45,Male,Single,4,Master,Medical,10,Moderate (6-15 mi),Non-Travel,1,10,10,3,Senior
+593,22,18-25,Male,Single,1,Below College,Technical Degree,4,Near (1-5 mi),Travel_Frequently,5,4,4,1,Entry / Associate
+595,48,46-55,Female,Married,5,Doctor,Marketing,2,Near (1-5 mi),Travel_Rarely,2,14,10,2,Mid-Level
+597,55,46-55,Female,Single,5,Doctor,Life Sciences,18,Far (16+ mi),Travel_Rarely,3,37,9,4,Manager / Lead
+599,41,36-45,Male,Single,2,College,Life Sciences,10,Moderate (6-15 mi),Non-Travel,7,16,10,2,Mid-Level
+600,35,26-35,Male,Married,3,Bachelor,Marketing,1,Near (1-5 mi),Travel_Rarely,9,15,10,2,Mid-Level
+601,40,36-45,Female,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,7,22,6,4,Manager / Lead
+602,39,36-45,Female,Married,1,Below College,Life Sciences,8,Moderate (6-15 mi),Travel_Frequently,1,8,4,1,Entry / Associate
+604,31,26-35,Male,Single,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,4,10,10,2,Mid-Level
+605,42,36-45,Male,Married,3,Bachelor,Medical,24,Far (16+ mi),Travel_Rarely,1,10,6,3,Senior
+606,45,36-45,Male,Married,3,Bachelor,Other,2,Near (1-5 mi),Travel_Rarely,0,9,10,2,Mid-Level
+608,26,26-35,Female,Divorced,4,Master,Life Sciences,17,Far (16+ mi),Travel_Frequently,0,8,1,1,Entry / Associate
+611,29,26-35,Male,Divorced,3,Bachelor,Technical Degree,19,Far (16+ mi),Travel_Rarely,4,8,6,2,Mid-Level
+612,33,26-35,Female,Divorced,5,Doctor,Medical,1,Near (1-5 mi),Travel_Rarely,4,10,7,4,Manager / Lead
+613,31,26-35,Male,Divorced,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,9,10,9,3,Senior
+614,18,18-25,Male,Single,3,Bachelor,Marketing,5,Near (1-5 mi),Travel_Frequently,1,0,11,1,Entry / Associate
+615,40,36-45,Male,Divorced,3,Bachelor,Other,28,Far (16+ mi),Non-Travel,3,20,10,3,Senior
+616,41,36-45,Female,Single,4,Master,Other,2,Near (1-5 mi),Non-Travel,2,10,3,2,Mid-Level
+618,26,26-35,Male,Divorced,2,College,Medical,29,Far (16+ mi),Travel_Rarely,5,8,10,2,Mid-Level
+620,35,26-35,Female,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,5,10,2,Mid-Level
+621,34,26-35,Male,Single,4,Master,Life Sciences,21,Far (16+ mi),Travel_Rarely,1,10,10,2,Mid-Level
+622,26,26-35,Male,Single,3,Bachelor,Technical Degree,24,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+623,37,36-45,Female,Single,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,4,12,6,3,Senior
+624,46,46-55,Female,Married,1,Below College,Medical,18,Far (16+ mi),Travel_Frequently,5,28,3,3,Senior
+625,41,36-45,Female,Married,5,Doctor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,7,22,9,4,Manager / Lead
+626,37,36-45,Male,Divorced,4,Master,Medical,9,Moderate (6-15 mi),Non-Travel,1,9,10,3,Senior
+630,52,46-55,Male,Divorced,2,College,Technical Degree,6,Moderate (6-15 mi),Travel_Rarely,3,18,8,2,Mid-Level
+631,32,26-35,Male,Married,4,Master,Other,11,Moderate (6-15 mi),Non-Travel,8,6,10,2,Mid-Level
+632,24,18-25,Male,Married,3,Bachelor,Medical,24,Far (16+ mi),Travel_Frequently,0,3,11,1,Entry / Associate
+634,38,36-45,Female,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,3,18,3,2,Mid-Level
+635,37,36-45,Female,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,6,8,6,2,Mid-Level
+638,49,46-55,Male,Divorced,4,Master,Life Sciences,18,Far (16+ mi),Travel_Rarely,1,31,7,5,Director / Executive
+639,24,18-25,Male,Married,3,Bachelor,Medical,23,Far (16+ mi),Travel_Rarely,1,6,8,1,Entry / Associate
+641,26,26-35,Male,Married,2,College,Marketing,28,Far (16+ mi),Travel_Rarely,1,6,10,2,Mid-Level
+643,24,18-25,Male,Married,2,College,Other,17,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+644,50,46-55,Male,Married,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Frequently,1,32,2,5,Director / Executive
+645,25,18-25,Male,Married,1,Below College,Medical,13,Moderate (6-15 mi),Travel_Rarely,1,7,11,1,Entry / Associate
+647,24,18-25,Female,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,6,4,1,Entry / Associate
+648,30,26-35,Male,Married,4,Master,Life Sciences,12,Moderate (6-15 mi),Travel_Frequently,1,1,11,1,Entry / Associate
+649,34,26-35,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+650,31,26-35,Male,Divorced,4,Master,Medical,13,Moderate (6-15 mi),Travel_Rarely,2,9,10,2,Mid-Level
+652,35,26-35,Male,Single,2,College,Other,25,Far (16+ mi),Travel_Rarely,4,9,4,2,Mid-Level
+653,31,26-35,Male,Divorced,4,Master,Medical,6,Moderate (6-15 mi),Travel_Rarely,4,13,10,2,Mid-Level
+655,27,26-35,Female,Divorced,4,Master,Medical,6,Moderate (6-15 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+656,37,36-45,Male,Married,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Rarely,4,17,10,2,Mid-Level
+657,20,18-25,Female,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+659,42,36-45,Female,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,10,3,2,Mid-Level
+661,43,36-45,Male,Divorced,4,Master,Other,6,Moderate (6-15 mi),Travel_Rarely,4,21,7,4,Manager / Lead
+662,38,36-45,Female,Single,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,8,8,1,Entry / Associate
+663,43,36-45,Male,Divorced,5,Doctor,Medical,9,Moderate (6-15 mi),Travel_Frequently,3,10,4,2,Mid-Level
+664,48,46-55,Female,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,7,21,5,4,Manager / Lead
+665,44,36-45,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,10,1,2,Mid-Level
+666,34,26-35,Female,Divorced,3,Bachelor,Technical Degree,14,Moderate (6-15 mi),Travel_Rarely,1,8,11,1,Entry / Associate
+667,27,26-35,Male,Divorced,1,Below College,Marketing,2,Near (1-5 mi),Travel_Rarely,0,5,11,1,Entry / Associate
+669,21,18-25,Male,Single,1,Below College,Technical Degree,22,Far (16+ mi),Travel_Rarely,1,3,11,1,Entry / Associate
+671,44,36-45,Male,Married,4,Master,Other,3,Near (1-5 mi),Travel_Rarely,4,26,5,5,Director / Executive
+675,22,18-25,Male,Married,1,Below College,Medical,6,Moderate (6-15 mi),Travel_Rarely,0,3,8,1,Entry / Associate
+677,33,26-35,Male,Divorced,4,Master,Marketing,8,Moderate (6-15 mi),Travel_Rarely,0,6,10,2,Mid-Level
+679,32,26-35,Female,Married,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,6,8,2,Mid-Level
+680,30,26-35,Female,Divorced,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Frequently,1,1,8,1,Entry / Associate
+682,53,46-55,Female,Single,1,Below College,Medical,1,Near (1-5 mi),Travel_Rarely,7,18,10,2,Mid-Level
+683,34,26-35,Male,Married,5,Doctor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,10,8,1,Entry / Associate
+684,45,36-45,Female,Married,4,Master,Life Sciences,26,Far (16+ mi),Travel_Frequently,2,5,10,2,Mid-Level
+686,26,26-35,Female,Married,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,1,3,4,1,Entry / Associate
+689,37,36-45,Male,Married,3,Bachelor,Other,3,Near (1-5 mi),Travel_Rarely,1,10,6,3,Senior
+690,29,26-35,Female,Married,2,College,Medical,3,Near (1-5 mi),Travel_Rarely,1,6,10,2,Mid-Level
+691,35,26-35,Male,Single,4,Master,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,1,17,8,2,Mid-Level
+692,33,26-35,Male,Divorced,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Frequently,3,15,3,2,Mid-Level
+698,54,46-55,Male,Married,4,Master,Medical,19,Far (16+ mi),Travel_Rarely,2,16,1,3,Senior
+699,36,36-45,Male,Divorced,2,College,Medical,9,Moderate (6-15 mi),Travel_Rarely,2,13,6,2,Mid-Level
+700,27,26-35,Male,Single,4,Master,Medical,3,Near (1-5 mi),Travel_Rarely,0,5,8,1,Entry / Associate
+701,20,18-25,Male,Single,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+702,33,26-35,Male,Single,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Frequently,1,10,8,1,Entry / Associate
+704,35,26-35,Male,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Non-Travel,1,1,4,1,Entry / Associate
+705,23,18-25,Male,Married,3,Bachelor,Medical,4,Near (1-5 mi),Travel_Rarely,2,5,8,1,Entry / Associate
+707,25,18-25,Male,Married,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,0,4,10,2,Mid-Level
+709,38,36-45,Female,Single,4,Master,Marketing,7,Moderate (6-15 mi),Travel_Rarely,0,8,10,2,Mid-Level
+710,29,26-35,Male,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,10,8,1,Entry / Associate
+712,48,46-55,Male,Married,1,Below College,Marketing,2,Near (1-5 mi),Travel_Rarely,3,12,10,2,Mid-Level
+714,27,26-35,Female,Divorced,1,Below College,Medical,3,Near (1-5 mi),Travel_Frequently,1,6,10,2,Mid-Level
+715,37,36-45,Male,Single,2,College,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,3,4,8,1,Entry / Associate
+716,50,46-55,Male,Married,1,Below College,Medical,28,Far (16+ mi),Travel_Rarely,1,20,4,1,Entry / Associate
+717,34,26-35,Female,Single,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,9,3,3,Senior
+720,24,18-25,Female,Single,2,College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,9,4,10,2,Mid-Level
+721,39,36-45,Female,Single,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Rarely,1,20,3,2,Mid-Level
+722,32,26-35,Male,Single,3,Bachelor,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+723,50,46-55,Male,Married,2,College,Technical Degree,8,Moderate (6-15 mi),Travel_Frequently,3,18,10,2,Mid-Level
+724,38,36-45,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,10,3,2,Mid-Level
+725,27,26-35,Female,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,9,6,3,Senior
+727,32,26-35,Female,Single,2,College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,3,10,7,3,Senior
+728,47,46-55,Male,Single,4,Master,Marketing,14,Moderate (6-15 mi),Travel_Rarely,2,20,10,2,Mid-Level
+729,40,36-45,Male,Married,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Frequently,5,20,10,3,Senior
+730,53,46-55,Male,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,3,32,7,4,Manager / Lead
+731,41,36-45,Male,Divorced,4,Master,Human Resources,10,Moderate (6-15 mi),Travel_Rarely,3,23,2,5,Director / Executive
+732,60,56+,Male,Single,4,Master,Marketing,16,Far (16+ mi),Travel_Rarely,8,10,10,2,Mid-Level
+733,27,26-35,Male,Divorced,2,College,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,1,9,6,3,Senior
+734,41,36-45,Male,Married,3,Bachelor,Human Resources,1,Near (1-5 mi),Travel_Rarely,1,22,2,5,Director / Executive
+738,50,46-55,Male,Married,4,Master,Marketing,8,Moderate (6-15 mi),Travel_Rarely,7,4,11,1,Entry / Associate
+741,28,26-35,Female,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,7,10,8,1,Entry / Associate
+742,36,36-45,Female,Married,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Non-Travel,9,10,7,3,Senior
+743,38,36-45,Female,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,10,6,3,Senior
+744,44,36-45,Male,Single,3,Bachelor,Medical,24,Far (16+ mi),Non-Travel,2,9,4,1,Entry / Associate
+746,47,46-55,Female,Divorced,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Frequently,9,28,10,4,Manager / Lead
+747,30,26-35,Male,Divorced,5,Doctor,Marketing,27,Far (16+ mi),Travel_Rarely,7,10,10,2,Mid-Level
+749,29,26-35,Male,Single,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+752,42,36-45,Male,Divorced,3,Bachelor,Medical,19,Far (16+ mi),Travel_Frequently,6,7,8,1,Entry / Associate
+754,43,36-45,Male,Married,3,Bachelor,Life Sciences,15,Moderate (6-15 mi),Travel_Frequently,3,7,10,2,Mid-Level
+757,34,26-35,Female,Single,2,College,Medical,8,Moderate (6-15 mi),Travel_Rarely,3,10,3,2,Mid-Level
+758,23,18-25,Male,Married,1,Below College,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+760,39,36-45,Female,Married,3,Bachelor,Human Resources,3,Near (1-5 mi),Travel_Rarely,9,12,1,2,Mid-Level
+762,56,56+,Male,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,7,30,3,4,Manager / Lead
+763,40,36-45,Female,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,0,5,8,1,Entry / Associate
+764,27,26-35,Female,Single,3,Bachelor,Medical,7,Moderate (6-15 mi),Travel_Rarely,8,9,3,2,Mid-Level
+766,29,26-35,Male,Divorced,3,Bachelor,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+769,53,46-55,Male,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,2,19,4,2,Mid-Level
+771,35,26-35,Female,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Non-Travel,2,16,3,2,Mid-Level
+772,32,26-35,Male,Married,4,Master,Life Sciences,24,Far (16+ mi),Travel_Frequently,1,10,4,2,Mid-Level
+773,38,36-45,Male,Married,5,Doctor,Medical,2,Near (1-5 mi),Travel_Rarely,6,6,8,1,Entry / Associate
+775,34,26-35,Female,Divorced,5,Doctor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,3,7,6,2,Mid-Level
+776,52,46-55,Male,Married,4,Master,Marketing,3,Near (1-5 mi),Travel_Rarely,1,34,9,4,Manager / Lead
+780,33,26-35,Male,Single,4,Master,Other,1,Near (1-5 mi),Travel_Rarely,1,10,8,1,Entry / Associate
+781,25,18-25,Female,Single,1,Below College,Medical,26,Far (16+ mi),Travel_Rarely,1,6,10,2,Mid-Level
+783,45,36-45,Male,Single,2,College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,0,9,11,2,Mid-Level
+784,23,18-25,Male,Single,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,2,8,1,Entry / Associate
+785,47,46-55,Female,Single,2,College,Life Sciences,27,Far (16+ mi),Travel_Frequently,4,8,10,2,Mid-Level
+786,34,26-35,Male,Single,3,Bachelor,Other,2,Near (1-5 mi),Travel_Rarely,1,6,10,2,Mid-Level
+787,55,46-55,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,5,24,5,5,Director / Executive
+789,36,36-45,Male,Single,4,Master,Life Sciences,8,Moderate (6-15 mi),Non-Travel,1,10,10,3,Senior
+791,52,46-55,Male,Married,4,Master,Medical,19,Far (16+ mi),Non-Travel,0,5,8,1,Entry / Associate
+792,26,26-35,Female,Divorced,2,College,Life Sciences,1,Near (1-5 mi),Travel_Frequently,3,5,4,1,Entry / Associate
+793,29,26-35,Female,Married,3,Bachelor,Medical,27,Far (16+ mi),Travel_Rarely,4,11,3,2,Mid-Level
+796,26,26-35,Male,Single,3,Bachelor,Technical Degree,8,Moderate (6-15 mi),Travel_Rarely,6,6,10,2,Mid-Level
+797,34,26-35,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,2,10,8,1,Entry / Associate
+799,54,46-55,Female,Divorced,4,Master,Medical,19,Far (16+ mi),Travel_Rarely,9,9,6,2,Mid-Level
+800,27,26-35,Male,Married,1,Below College,Marketing,8,Moderate (6-15 mi),Travel_Frequently,0,5,10,2,Mid-Level
+802,37,36-45,Female,Divorced,1,Below College,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+803,38,36-45,Female,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Frequently,6,17,6,2,Mid-Level
+804,34,26-35,Female,Single,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+805,35,26-35,Female,Married,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,3,11,1,Entry / Associate
+806,30,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,7,4,1,Entry / Associate
+807,40,36-45,Female,Married,2,College,Medical,2,Near (1-5 mi),Travel_Frequently,1,8,3,2,Mid-Level
+808,34,26-35,Female,Married,2,College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,5,6,10,2,Mid-Level
+809,42,36-45,Male,Divorced,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Frequently,1,24,5,5,Director / Executive
+811,23,18-25,Male,Married,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+812,24,18-25,Male,Divorced,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Non-Travel,1,1,4,1,Entry / Associate
+813,52,46-55,Female,Married,4,Master,Life Sciences,11,Moderate (6-15 mi),Travel_Rarely,8,9,4,2,Mid-Level
+815,50,46-55,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,5,30,7,4,Manager / Lead
+816,29,26-35,Female,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+817,33,26-35,Male,Married,3,Bachelor,Medical,7,Moderate (6-15 mi),Travel_Rarely,0,14,7,3,Senior
+819,33,26-35,Female,Single,3,Bachelor,Marketing,16,Far (16+ mi),Travel_Rarely,5,6,10,2,Mid-Level
+820,47,46-55,Female,Married,2,College,Other,2,Near (1-5 mi),Travel_Rarely,1,26,5,4,Manager / Lead
+823,36,36-45,Female,Married,3,Bachelor,Other,1,Near (1-5 mi),Travel_Rarely,0,10,6,2,Mid-Level
+824,29,26-35,Male,Married,2,College,Life Sciences,23,Far (16+ mi),Travel_Rarely,1,10,8,1,Entry / Associate
+825,58,56+,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,7,40,7,5,Director / Executive
+826,35,26-35,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,7,8,1,Entry / Associate
+827,42,36-45,Female,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,9,8,6,2,Mid-Level
+828,28,26-35,Male,Single,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,6,5,8,1,Entry / Associate
+829,36,36-45,Male,Married,3,Bachelor,Human Resources,13,Moderate (6-15 mi),Travel_Rarely,4,8,1,1,Entry / Associate
+830,32,26-35,Female,Married,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,14,6,2,Mid-Level
+832,40,36-45,Male,Single,4,Master,Medical,16,Far (16+ mi),Travel_Frequently,6,10,4,2,Mid-Level
+833,30,26-35,Female,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,5,12,6,2,Mid-Level
+834,45,36-45,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+836,42,36-45,Male,Married,3,Bachelor,Life Sciences,29,Far (16+ mi),Travel_Rarely,1,10,6,2,Mid-Level
+837,38,36-45,Male,Divorced,3,Bachelor,Life Sciences,12,Moderate (6-15 mi),Travel_Frequently,2,13,3,2,Mid-Level
+838,34,26-35,Female,Single,4,Master,Life Sciences,16,Far (16+ mi),Travel_Frequently,1,6,8,1,Entry / Associate
+840,49,46-55,Female,Married,3,Bachelor,Marketing,11,Moderate (6-15 mi),Travel_Rarely,1,9,10,3,Senior
+842,55,46-55,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,4,12,10,2,Mid-Level
+843,43,36-45,Male,Married,2,College,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,6,22,7,4,Manager / Lead
+844,27,26-35,Male,Divorced,1,Below College,Technical Degree,5,Near (1-5 mi),Travel_Rarely,1,9,7,3,Senior
+845,35,26-35,Male,Single,3,Bachelor,Other,7,Moderate (6-15 mi),Travel_Rarely,3,17,6,3,Senior
+846,28,26-35,Female,Married,4,Master,Marketing,2,Near (1-5 mi),Travel_Rarely,1,8,10,2,Mid-Level
+847,34,26-35,Male,Married,2,College,Human Resources,3,Near (1-5 mi),Travel_Rarely,0,4,1,1,Entry / Associate
+848,26,26-35,Female,Married,2,College,Medical,5,Near (1-5 mi),Travel_Frequently,1,8,8,1,Entry / Associate
+850,27,26-35,Male,Married,3,Bachelor,Medical,3,Near (1-5 mi),Non-Travel,1,0,8,1,Entry / Associate
+851,51,46-55,Female,Married,4,Master,Marketing,26,Far (16+ mi),Travel_Rarely,2,29,9,4,Manager / Lead
+852,44,36-45,Male,Single,3,Bachelor,Medical,4,Near (1-5 mi),Travel_Rarely,9,10,3,2,Mid-Level
+854,25,18-25,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,7,6,8,1,Entry / Associate
+855,33,26-35,Male,Divorced,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,9,10,2,Mid-Level
+856,35,26-35,Female,Single,1,Below College,Medical,27,Far (16+ mi),Travel_Rarely,1,6,8,1,Entry / Associate
+857,36,36-45,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,18,10,2,Mid-Level
+859,32,26-35,Male,Divorced,4,Master,Life Sciences,13,Moderate (6-15 mi),Travel_Rarely,2,8,10,2,Mid-Level
+861,30,26-35,Male,Divorced,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Frequently,9,10,8,1,Entry / Associate
+862,53,46-55,Female,Married,2,College,Marketing,7,Moderate (6-15 mi),Travel_Rarely,7,35,10,3,Senior
+864,45,36-45,Male,Divorced,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,4,18,10,3,Senior
+865,32,26-35,Female,Married,2,College,Medical,8,Moderate (6-15 mi),Travel_Rarely,5,9,8,2,Mid-Level
+867,52,46-55,Female,Married,4,Master,Medical,25,Far (16+ mi),Travel_Frequently,3,31,6,4,Manager / Lead
+868,37,36-45,Male,Divorced,4,Master,Marketing,16,Far (16+ mi),Travel_Rarely,4,9,10,2,Mid-Level
+869,28,26-35,Male,Divorced,2,College,Medical,8,Moderate (6-15 mi),Travel_Rarely,1,6,1,1,Entry / Associate
+872,22,18-25,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,6,4,6,2,Mid-Level
+874,44,36-45,Male,Married,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,2,10,4,1,Entry / Associate
+875,42,36-45,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Frequently,5,8,8,1,Entry / Associate
+878,36,36-45,Male,Married,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,0,6,1,1,Entry / Associate
+879,25,18-25,Male,Married,1,Below College,Other,3,Near (1-5 mi),Travel_Rarely,1,5,10,2,Mid-Level
+880,35,26-35,Female,Married,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,17,6,3,Senior
+881,35,26-35,Female,Divorced,4,Master,Life Sciences,25,Far (16+ mi),Travel_Frequently,1,10,8,1,Entry / Associate
+882,32,26-35,Male,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Non-Travel,0,4,4,1,Entry / Associate
+885,25,18-25,Male,Married,1,Below College,Marketing,4,Near (1-5 mi),Travel_Rarely,1,5,10,2,Mid-Level
+887,49,46-55,Female,Married,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,2,7,8,1,Entry / Associate
+888,24,18-25,Male,Married,1,Below College,Life Sciences,4,Near (1-5 mi),Non-Travel,0,6,4,1,Entry / Associate
+889,32,26-35,Male,Married,2,College,Life Sciences,5,Near (1-5 mi),Travel_Frequently,1,10,10,2,Mid-Level
+893,38,36-45,Male,Married,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,0,3,11,1,Entry / Associate
+894,42,36-45,Female,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,2,17,4,2,Mid-Level
+895,31,26-35,Male,Married,4,Master,Life Sciences,11,Moderate (6-15 mi),Travel_Rarely,3,8,8,1,Entry / Associate
+896,29,26-35,Female,Divorced,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,6,5,11,1,Entry / Associate
+897,53,46-55,Male,Married,3,Bachelor,Marketing,8,Moderate (6-15 mi),Travel_Rarely,5,28,10,4,Manager / Lead
+899,35,26-35,Male,Married,3,Bachelor,Technical Degree,25,Far (16+ mi),Travel_Rarely,3,16,6,3,Senior
+900,37,36-45,Female,Married,2,College,Medical,21,Far (16+ mi),Travel_Frequently,5,10,11,1,Entry / Associate
+901,53,46-55,Female,Single,4,Master,Life Sciences,23,Far (16+ mi),Travel_Rarely,6,33,7,4,Manager / Lead
+902,43,36-45,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,4,12,3,2,Mid-Level
+903,47,46-55,Female,Married,2,College,Marketing,2,Near (1-5 mi),Travel_Rarely,0,8,10,2,Mid-Level
+904,37,36-45,Male,Single,2,College,Medical,19,Far (16+ mi),Non-Travel,1,10,10,3,Senior
+905,50,46-55,Male,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Non-Travel,1,31,5,4,Manager / Lead
+909,39,36-45,Female,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,8,13,1,2,Mid-Level
+910,33,26-35,Male,Divorced,2,College,Human Resources,3,Near (1-5 mi),Travel_Rarely,3,7,1,1,Entry / Associate
+911,32,26-35,Male,Single,4,Master,Life Sciences,25,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+912,29,26-35,Female,Divorced,1,Below College,Medical,7,Moderate (6-15 mi),Travel_Rarely,6,8,4,1,Entry / Associate
+913,44,36-45,Male,Married,2,College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,8,8,1,Entry / Associate
+916,28,26-35,Male,Single,4,Master,Medical,5,Near (1-5 mi),Travel_Rarely,1,4,10,2,Mid-Level
+918,58,56+,Male,Divorced,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,9,3,4,1,Entry / Associate
+920,43,36-45,Female,Divorced,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,4,4,6,2,Mid-Level
+922,20,18-25,Female,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+923,21,18-25,Female,Single,1,Below College,Other,18,Far (16+ mi),Travel_Rarely,1,1,8,1,Entry / Associate
+924,36,36-45,Male,Married,1,Below College,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,0,17,3,2,Mid-Level
+925,47,46-55,Female,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,3,11,1,Entry / Associate
+926,22,18-25,Female,Married,1,Below College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,0,4,6,2,Mid-Level
+927,41,36-45,Female,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,4,10,4,1,Entry / Associate
+930,28,26-35,Female,Divorced,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,5,6,8,1,Entry / Associate
+932,39,36-45,Male,Married,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,7,8,4,1,Entry / Associate
+933,27,26-35,Female,Single,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+934,34,26-35,Male,Divorced,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+936,42,36-45,Female,Single,2,College,Medical,14,Moderate (6-15 mi),Travel_Rarely,7,10,10,2,Mid-Level
+939,33,26-35,Male,Single,4,Master,Other,1,Near (1-5 mi),Travel_Rarely,3,6,8,1,Entry / Associate
+940,58,56+,Female,Divorced,3,Bachelor,Technical Degree,5,Near (1-5 mi),Travel_Rarely,2,24,3,3,Senior
+941,31,26-35,Male,Married,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,3,13,11,1,Entry / Associate
+942,35,26-35,Female,Married,1,Below College,Life Sciences,21,Far (16+ mi),Travel_Rarely,1,10,3,2,Mid-Level
+944,49,46-55,Female,Married,2,College,Other,8,Moderate (6-15 mi),Travel_Rarely,4,29,4,3,Senior
+945,48,46-55,Male,Married,4,Master,Medical,20,Far (16+ mi),Travel_Rarely,4,13,8,1,Entry / Associate
+947,31,26-35,Female,Married,2,College,Marketing,20,Far (16+ mi),Non-Travel,1,9,10,2,Mid-Level
+949,36,36-45,Male,Single,4,Master,Other,7,Moderate (6-15 mi),Travel_Rarely,2,8,8,1,Entry / Associate
+950,38,36-45,Female,Married,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,1,15,7,3,Senior
+951,32,26-35,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Non-Travel,6,5,4,1,Entry / Associate
+952,25,18-25,Male,Married,2,College,Marketing,19,Far (16+ mi),Travel_Rarely,1,1,11,1,Entry / Associate
+954,40,36-45,Male,Divorced,4,Master,Marketing,10,Moderate (6-15 mi),Travel_Rarely,2,11,10,3,Senior
+956,26,26-35,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Frequently,1,7,10,2,Mid-Level
+957,41,36-45,Male,Single,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,2,20,4,1,Entry / Associate
+958,36,36-45,Male,Single,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,4,16,4,1,Entry / Associate
+959,19,18-25,Male,Single,3,Bachelor,Other,21,Far (16+ mi),Travel_Rarely,1,1,11,1,Entry / Associate
+960,20,18-25,Male,Single,3,Bachelor,Technical Degree,4,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+961,31,26-35,Female,Married,3,Bachelor,Medical,12,Moderate (6-15 mi),Travel_Rarely,0,10,3,2,Mid-Level
+964,40,36-45,Male,Divorced,4,Master,Medical,9,Moderate (6-15 mi),Travel_Frequently,8,3,8,1,Entry / Associate
+966,32,26-35,Female,Married,4,Master,Medical,3,Near (1-5 mi),Travel_Rarely,1,8,6,2,Mid-Level
+967,36,36-45,Male,Married,1,Below College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,1,16,10,3,Senior
+969,33,26-35,Female,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,6,3,2,Mid-Level
+970,37,36-45,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,5,17,10,3,Senior
+972,45,36-45,Male,Married,2,College,Life Sciences,4,Near (1-5 mi),Non-Travel,1,9,4,2,Mid-Level
+974,29,26-35,Female,Married,3,Bachelor,Technical Degree,20,Far (16+ mi),Travel_Frequently,1,3,11,1,Entry / Associate
+975,35,26-35,Female,Married,3,Bachelor,Medical,18,Far (16+ mi),Travel_Rarely,1,5,10,2,Mid-Level
+976,52,46-55,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,2,26,5,4,Manager / Lead
+977,58,56+,Male,Single,3,Bachelor,Technical Degree,2,Near (1-5 mi),Travel_Rarely,4,7,8,1,Entry / Associate
+981,53,46-55,Male,Divorced,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,6,22,9,4,Manager / Lead
+982,30,26-35,Male,Divorced,2,College,Other,8,Moderate (6-15 mi),Travel_Rarely,5,10,10,3,Senior
+983,38,36-45,Female,Single,3,Bachelor,Technical Degree,10,Moderate (6-15 mi),Non-Travel,1,6,10,2,Mid-Level
+984,35,26-35,Male,Divorced,4,Master,Life Sciences,3,Near (1-5 mi),Travel_Rarely,6,12,10,3,Senior
+985,39,36-45,Male,Single,5,Doctor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,9,10,3,Senior
+986,40,36-45,Female,Single,3,Bachelor,Life Sciences,24,Far (16+ mi),Non-Travel,4,22,10,4,Manager / Lead
+987,47,46-55,Male,Divorced,4,Master,Medical,16,Far (16+ mi),Travel_Frequently,1,20,6,2,Mid-Level
+990,36,36-45,Male,Divorced,4,Master,Technical Degree,8,Moderate (6-15 mi),Non-Travel,4,12,10,2,Mid-Level
+991,31,26-35,Male,Single,2,College,Medical,9,Moderate (6-15 mi),Non-Travel,0,4,8,1,Entry / Associate
+992,33,26-35,Male,Single,3,Bachelor,Life Sciences,17,Far (16+ mi),Non-Travel,1,10,9,4,Manager / Lead
+994,29,26-35,Female,Single,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,6,3,8,1,Entry / Associate
+995,33,26-35,Female,Single,1,Below College,Life Sciences,13,Moderate (6-15 mi),Travel_Rarely,3,5,8,1,Entry / Associate
+996,45,36-45,Female,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,3,8,4,1,Entry / Associate
+997,50,46-55,Male,Divorced,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,9,32,7,4,Manager / Lead
+998,33,26-35,Female,Married,4,Master,Other,1,Near (1-5 mi),Travel_Frequently,1,6,3,2,Mid-Level
+999,41,36-45,Male,Divorced,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Frequently,2,21,7,5,Director / Executive
+1001,27,26-35,Female,Married,4,Master,Technical Degree,16,Far (16+ mi),Travel_Rarely,9,4,4,1,Entry / Associate
+1002,45,36-45,Male,Married,2,College,Life Sciences,23,Far (16+ mi),Non-Travel,1,9,4,2,Mid-Level
+1003,47,46-55,Female,Single,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,9,10,2,Mid-Level
+1004,30,26-35,Female,Married,3,Bachelor,Life Sciences,22,Far (16+ mi),Travel_Rarely,4,7,8,1,Entry / Associate
+1005,50,46-55,Male,Married,3,Bachelor,Life Sciences,24,Far (16+ mi),Travel_Rarely,3,22,6,4,Manager / Lead
+1006,38,36-45,Male,Married,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Frequently,0,3,8,1,Entry / Associate
+1007,46,46-55,Male,Divorced,2,College,Medical,7,Moderate (6-15 mi),Travel_Rarely,6,13,6,3,Senior
+1009,24,18-25,Female,Divorced,1,Below College,Medical,17,Far (16+ mi),Travel_Rarely,1,5,6,2,Mid-Level
+1010,35,26-35,Male,Divorced,4,Master,Other,14,Moderate (6-15 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+1011,31,26-35,Female,Married,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,4,6,2,Mid-Level
+1012,18,18-25,Male,Single,2,College,Life Sciences,5,Near (1-5 mi),Non-Travel,1,0,8,1,Entry / Associate
+1013,54,46-55,Female,Married,3,Bachelor,Technical Degree,17,Far (16+ mi),Travel_Rarely,8,22,6,3,Senior
+1014,35,26-35,Female,Divorced,4,Master,Medical,25,Far (16+ mi),Travel_Rarely,1,16,3,3,Senior
+1015,30,26-35,Female,Married,2,College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,0,9,7,3,Senior
+1016,20,18-25,Female,Single,3,Bachelor,Medical,11,Moderate (6-15 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1017,30,26-35,Female,Single,3,Bachelor,Medical,5,Near (1-5 mi),Travel_Frequently,0,4,4,1,Entry / Associate
+1018,26,26-35,Male,Married,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,1,8,6,2,Mid-Level
+1019,22,18-25,Male,Married,1,Below College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,4,4,1,Entry / Associate
+1022,48,46-55,Male,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,2,19,3,2,Mid-Level
+1024,48,46-55,Male,Single,4,Master,Life Sciences,4,Near (1-5 mi),Travel_Rarely,7,27,3,3,Senior
+1025,41,36-45,Female,Single,2,College,Medical,7,Moderate (6-15 mi),Travel_Rarely,6,8,6,2,Mid-Level
+1026,39,36-45,Female,Married,1,Below College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,21,6,4,Manager / Lead
+1027,27,26-35,Female,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,4,6,2,Mid-Level
+1028,35,26-35,Male,Divorced,3,Bachelor,Other,10,Moderate (6-15 mi),Travel_Rarely,1,3,4,1,Entry / Associate
+1029,42,36-45,Male,Married,2,College,Marketing,5,Near (1-5 mi),Travel_Rarely,6,21,9,5,Director / Executive
+1030,50,46-55,Male,Married,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,4,8,4,1,Entry / Associate
+1032,59,56+,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,3,30,6,4,Manager / Lead
+1033,37,36-45,Female,Married,2,College,Medical,11,Moderate (6-15 mi),Travel_Rarely,5,15,3,2,Mid-Level
+1034,55,46-55,Male,Married,4,Master,Medical,18,Far (16+ mi),Travel_Frequently,3,17,3,2,Mid-Level
+1035,41,36-45,Female,Divorced,1,Below College,Life Sciences,7,Moderate (6-15 mi),Non-Travel,1,21,7,5,Director / Executive
+1036,38,36-45,Male,Single,4,Master,Life Sciences,3,Near (1-5 mi),Travel_Rarely,8,19,10,2,Mid-Level
+1037,26,26-35,Male,Single,2,College,Medical,29,Far (16+ mi),Non-Travel,8,7,10,2,Mid-Level
+1038,52,46-55,Female,Married,1,Below College,Marketing,2,Near (1-5 mi),Travel_Rarely,1,33,9,5,Director / Executive
+1039,44,36-45,Female,Married,3,Bachelor,Medical,28,Far (16+ mi),Travel_Rarely,3,23,10,4,Manager / Lead
+1040,50,46-55,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Non-Travel,0,19,10,2,Mid-Level
+1042,36,36-45,Female,Single,4,Master,Life Sciences,16,Far (16+ mi),Travel_Rarely,1,18,4,1,Entry / Associate
+1043,39,36-45,Female,Single,3,Bachelor,Medical,22,Far (16+ mi),Travel_Frequently,1,21,6,3,Senior
+1044,33,26-35,Female,Single,1,Below College,Life Sciences,8,Moderate (6-15 mi),Non-Travel,0,3,11,1,Entry / Associate
+1045,45,36-45,Female,Married,2,College,Life Sciences,11,Moderate (6-15 mi),Travel_Rarely,3,26,9,4,Manager / Lead
+1046,32,26-35,Female,Single,4,Master,Medical,29,Far (16+ mi),Non-Travel,9,10,4,1,Entry / Associate
+1047,34,26-35,Male,Divorced,4,Master,Marketing,1,Near (1-5 mi),Travel_Rarely,0,16,10,2,Mid-Level
+1048,59,56+,Male,Married,2,College,Technical Degree,1,Near (1-5 mi),Travel_Rarely,3,14,9,3,Senior
+1049,45,36-45,Male,Single,4,Master,Medical,24,Far (16+ mi),Travel_Rarely,1,6,1,1,Entry / Associate
+1050,53,46-55,Female,Married,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Frequently,2,30,10,3,Senior
+1052,36,36-45,Male,Divorced,3,Bachelor,Other,15,Moderate (6-15 mi),Travel_Rarely,7,9,4,2,Mid-Level
+1053,26,26-35,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Frequently,6,6,8,1,Entry / Associate
+1055,34,26-35,Female,Married,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+1056,28,26-35,Male,Married,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+1060,38,36-45,Male,Married,4,Master,Other,3,Near (1-5 mi),Travel_Frequently,3,8,8,1,Entry / Associate
+1061,50,46-55,Male,Married,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,2,29,7,5,Director / Executive
+1062,37,36-45,Female,Single,3,Bachelor,Other,3,Near (1-5 mi),Travel_Rarely,3,8,3,2,Mid-Level
+1066,40,36-45,Male,Married,3,Bachelor,Marketing,26,Far (16+ mi),Travel_Rarely,1,8,10,2,Mid-Level
+1068,26,26-35,Female,Divorced,1,Below College,Medical,1,Near (1-5 mi),Travel_Frequently,1,5,8,1,Entry / Associate
+1069,46,46-55,Male,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,9,23,7,5,Director / Executive
+1070,54,46-55,Female,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,6,13,10,3,Senior
+1071,56,56+,Female,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Frequently,2,18,8,1,Entry / Associate
+1073,36,36-45,Female,Single,5,Doctor,Medical,12,Moderate (6-15 mi),Travel_Rarely,0,15,6,3,Senior
+1074,55,46-55,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Non-Travel,7,31,5,4,Manager / Lead
+1076,43,36-45,Male,Divorced,3,Bachelor,Medical,25,Far (16+ mi),Travel_Rarely,5,18,10,3,Senior
+1077,20,18-25,Female,Single,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Frequently,1,2,11,1,Entry / Associate
+1079,21,18-25,Female,Single,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1080,46,46-55,Female,Divorced,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,8,19,8,2,Mid-Level
+1081,51,46-55,Male,Married,4,Master,Life Sciences,4,Near (1-5 mi),Travel_Rarely,9,18,8,1,Entry / Associate
+1082,28,26-35,Male,Single,2,College,Technical Degree,24,Far (16+ mi),Non-Travel,1,10,3,3,Senior
+1083,26,26-35,Male,Married,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,1,6,4,1,Entry / Associate
+1084,30,26-35,Male,Married,3,Bachelor,Other,20,Far (16+ mi),Travel_Rarely,0,7,6,2,Mid-Level
+1085,41,36-45,Female,Married,2,College,Technical Degree,7,Moderate (6-15 mi),Travel_Rarely,1,10,8,1,Entry / Associate
+1088,38,36-45,Female,Married,1,Below College,Life Sciences,17,Far (16+ mi),Travel_Rarely,0,20,3,3,Senior
+1092,40,36-45,Male,Married,4,Master,Technical Degree,20,Far (16+ mi),Travel_Rarely,4,14,3,3,Senior
+1094,27,26-35,Male,Married,5,Doctor,Life Sciences,8,Moderate (6-15 mi),Non-Travel,1,3,4,1,Entry / Associate
+1096,55,46-55,Male,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,3,23,6,3,Senior
+1097,28,26-35,Female,Single,3,Bachelor,Other,10,Moderate (6-15 mi),Travel_Rarely,3,10,8,2,Mid-Level
+1098,44,36-45,Male,Married,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,9,24,1,3,Senior
+1099,33,26-35,Male,Divorced,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,4,9,3,3,Senior
+1100,35,26-35,Male,Single,3,Bachelor,Technical Degree,4,Near (1-5 mi),Travel_Rarely,0,9,10,3,Senior
+1101,33,26-35,Female,Single,4,Master,Medical,29,Far (16+ mi),Travel_Frequently,1,14,8,2,Mid-Level
+1102,28,26-35,Male,Divorced,2,College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,1,4,4,1,Entry / Associate
+1103,34,26-35,Male,Single,1,Below College,Life Sciences,3,Near (1-5 mi),Travel_Frequently,0,7,3,2,Mid-Level
+1105,37,36-45,Female,Divorced,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,2,8,10,2,Mid-Level
+1106,25,18-25,Male,Married,1,Below College,Technical Degree,4,Near (1-5 mi),Travel_Rarely,1,7,4,1,Entry / Associate
+1107,26,26-35,Male,Divorced,3,Bachelor,Medical,21,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1108,33,26-35,Male,Single,3,Bachelor,Medical,25,Far (16+ mi),Travel_Rarely,4,5,8,1,Entry / Associate
+1109,42,36-45,Male,Married,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,0,23,5,4,Manager / Lead
+1111,28,26-35,Male,Divorced,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Frequently,1,1,4,1,Entry / Associate
+1113,50,46-55,Male,Single,4,Master,Other,1,Near (1-5 mi),Travel_Frequently,3,5,10,2,Mid-Level
+1114,33,26-35,Female,Married,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,0,4,10,2,Mid-Level
+1115,34,26-35,Male,Married,4,Master,Life Sciences,3,Near (1-5 mi),Non-Travel,3,6,8,1,Entry / Associate
+1116,48,46-55,Male,Single,4,Master,Medical,1,Near (1-5 mi),Non-Travel,2,27,5,4,Manager / Lead
+1117,45,36-45,Female,Married,4,Master,Life Sciences,9,Moderate (6-15 mi),Non-Travel,1,15,10,2,Mid-Level
+1118,52,46-55,Male,Single,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,7,18,3,3,Senior
+1119,38,36-45,Male,Divorced,4,Master,Marketing,10,Moderate (6-15 mi),Travel_Rarely,0,9,10,3,Senior
+1120,29,26-35,Female,Divorced,4,Master,Life Sciences,28,Far (16+ mi),Travel_Rarely,4,11,8,1,Entry / Associate
+1121,28,26-35,Female,Divorced,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,0,10,6,3,Senior
+1124,46,46-55,Male,Married,1,Below College,Marketing,3,Near (1-5 mi),Travel_Rarely,3,23,9,4,Manager / Lead
+1125,38,36-45,Male,Single,2,College,Marketing,2,Near (1-5 mi),Travel_Rarely,7,10,10,3,Senior
+1126,43,36-45,Female,Married,3,Bachelor,Life Sciences,27,Far (16+ mi),Travel_Frequently,8,18,6,3,Senior
+1127,39,36-45,Male,Divorced,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Frequently,7,21,3,4,Manager / Lead
+1128,40,36-45,Male,Single,3,Bachelor,Medical,14,Moderate (6-15 mi),Travel_Rarely,1,21,7,5,Director / Executive
+1131,21,18-25,Female,Single,1,Below College,Technical Degree,1,Near (1-5 mi),Travel_Rarely,1,2,8,1,Entry / Associate
+1132,39,36-45,Male,Single,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Non-Travel,9,9,4,2,Mid-Level
+1133,36,36-45,Male,Single,4,Master,Life Sciences,18,Far (16+ mi),Non-Travel,2,18,6,2,Mid-Level
+1135,31,26-35,Male,Married,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Frequently,0,3,11,1,Entry / Associate
+1136,28,26-35,Male,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+1137,35,26-35,Male,Divorced,2,College,Marketing,11,Moderate (6-15 mi),Travel_Frequently,1,5,10,2,Mid-Level
+1138,49,46-55,Male,Married,4,Master,Technical Degree,8,Moderate (6-15 mi),Travel_Rarely,6,22,10,4,Manager / Lead
+1140,34,26-35,Male,Single,2,College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,2,5,6,2,Mid-Level
+1143,29,26-35,Female,Divorced,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,0,8,8,1,Entry / Associate
+1148,42,36-45,Male,Single,3,Bachelor,Medical,29,Far (16+ mi),Travel_Rarely,4,16,4,2,Mid-Level
+1150,29,26-35,Male,Married,1,Below College,Medical,8,Moderate (6-15 mi),Travel_Rarely,1,10,6,2,Mid-Level
+1152,38,36-45,Male,Married,3,Bachelor,Human Resources,1,Near (1-5 mi),Travel_Rarely,1,7,1,1,Entry / Associate
+1154,28,26-35,Male,Divorced,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Frequently,1,3,8,1,Entry / Associate
+1156,18,18-25,Male,Single,1,Below College,Medical,8,Moderate (6-15 mi),Non-Travel,1,0,4,1,Entry / Associate
+1157,33,26-35,Female,Single,4,Master,Marketing,9,Moderate (6-15 mi),Travel_Rarely,0,6,10,2,Mid-Level
+1158,41,36-45,Male,Married,4,Master,Life Sciences,12,Moderate (6-15 mi),Travel_Rarely,3,6,4,1,Entry / Associate
+1160,31,26-35,Male,Married,3,Bachelor,Medical,15,Moderate (6-15 mi),Travel_Frequently,1,2,4,1,Entry / Associate
+1161,37,36-45,Female,Divorced,2,College,Medical,25,Far (16+ mi),Travel_Rarely,7,9,3,2,Mid-Level
+1162,27,26-35,Male,Married,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,1,4,8,1,Entry / Associate
+1163,34,26-35,Female,Married,1,Below College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,6,10,2,Mid-Level
+1164,35,26-35,Male,Single,4,Master,Technical Degree,8,Moderate (6-15 mi),Travel_Rarely,1,6,1,1,Entry / Associate
+1165,29,26-35,Female,Married,1,Below College,Life Sciences,23,Far (16+ mi),Travel_Rarely,1,11,10,3,Senior
+1166,40,36-45,Female,Single,4,Master,Medical,9,Moderate (6-15 mi),Travel_Frequently,9,20,7,3,Senior
+1167,42,36-45,Male,Single,3,Bachelor,Life Sciences,12,Moderate (6-15 mi),Travel_Frequently,0,22,10,4,Manager / Lead
+1171,42,36-45,Male,Single,4,Master,Marketing,4,Near (1-5 mi),Travel_Rarely,7,9,10,2,Mid-Level
+1172,35,26-35,Male,Married,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,6,10,4,1,Entry / Associate
+1173,24,18-25,Male,Single,3,Bachelor,Medical,24,Far (16+ mi),Travel_Rarely,8,6,4,1,Entry / Associate
+1175,28,26-35,Female,Married,1,Below College,Life Sciences,12,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1177,26,26-35,Male,Married,4,Master,Medical,3,Near (1-5 mi),Travel_Rarely,1,8,4,1,Entry / Associate
+1179,30,26-35,Male,Married,3,Bachelor,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1180,40,36-45,Female,Married,2,College,Medical,26,Far (16+ mi),Travel_Frequently,3,16,8,2,Mid-Level
+1182,35,26-35,Male,Divorced,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,2,15,6,3,Senior
+1184,34,26-35,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Frequently,0,14,3,2,Mid-Level
+1185,35,26-35,Male,Married,4,Master,Other,4,Near (1-5 mi),Travel_Frequently,1,2,4,1,Entry / Associate
+1188,43,36-45,Female,Single,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,8,7,10,2,Mid-Level
+1190,32,26-35,Female,Divorced,1,Below College,Life Sciences,2,Near (1-5 mi),Non-Travel,1,1,11,1,Entry / Associate
+1191,56,56+,Female,Divorced,4,Master,Technical Degree,4,Near (1-5 mi),Travel_Rarely,4,28,5,5,Director / Executive
+1192,29,26-35,Female,Married,1,Below College,Medical,6,Moderate (6-15 mi),Travel_Rarely,1,10,4,1,Entry / Associate
+1193,19,18-25,Male,Single,2,College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1195,45,36-45,Female,Married,3,Bachelor,Medical,7,Moderate (6-15 mi),Travel_Rarely,4,7,8,1,Entry / Associate
+1196,37,36-45,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,14,6,2,Mid-Level
+1198,20,18-25,Male,Single,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,1,2,4,1,Entry / Associate
+1200,44,36-45,Male,Single,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+1201,53,46-55,Female,Divorced,2,College,Medical,7,Moderate (6-15 mi),Travel_Rarely,3,26,5,5,Director / Executive
+1202,29,26-35,Female,Married,1,Below College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+1203,22,18-25,Male,Married,4,Master,Life Sciences,3,Near (1-5 mi),Travel_Frequently,0,1,8,1,Entry / Associate
+1204,46,46-55,Female,Married,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Rarely,8,28,9,4,Manager / Lead
+1206,44,36-45,Male,Single,3,Bachelor,Life Sciences,17,Far (16+ mi),Non-Travel,2,6,8,1,Entry / Associate
+1207,33,26-35,Male,Married,3,Bachelor,Human Resources,2,Near (1-5 mi),Travel_Rarely,1,5,1,1,Entry / Associate
+1210,41,36-45,Male,Divorced,2,College,Life Sciences,5,Near (1-5 mi),Non-Travel,6,5,8,1,Entry / Associate
+1211,30,26-35,Male,Divorced,4,Master,Life Sciences,29,Far (16+ mi),Travel_Rarely,8,8,10,2,Mid-Level
+1212,40,36-45,Male,Married,4,Master,Medical,2,Near (1-5 mi),Travel_Frequently,5,5,10,2,Mid-Level
+1215,50,46-55,Female,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Frequently,2,32,5,4,Manager / Lead
+1216,28,26-35,Male,Married,4,Master,Medical,19,Far (16+ mi),Travel_Rarely,1,6,4,1,Entry / Associate
+1217,46,46-55,Male,Married,2,College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,5,25,7,5,Director / Executive
+1218,35,26-35,Male,Married,4,Master,Life Sciences,17,Far (16+ mi),Travel_Rarely,3,15,10,2,Mid-Level
+1219,24,18-25,Female,Married,2,College,Life Sciences,17,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1220,33,26-35,Female,Married,3,Bachelor,Medical,25,Far (16+ mi),Travel_Frequently,1,10,10,2,Mid-Level
+1221,36,36-45,Male,Divorced,4,Master,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,1,7,4,1,Entry / Associate
+1224,30,26-35,Male,Divorced,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,10,4,2,Mid-Level
+1225,44,36-45,Male,Single,4,Master,Other,29,Far (16+ mi),Travel_Rarely,1,20,8,2,Mid-Level
+1226,20,18-25,Male,Single,3,Bachelor,Marketing,21,Far (16+ mi),Travel_Rarely,1,2,11,1,Entry / Associate
+1228,46,46-55,Male,Divorced,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Rarely,2,12,6,2,Mid-Level
+1231,42,36-45,Male,Married,5,Doctor,Medical,2,Near (1-5 mi),Non-Travel,7,10,1,2,Mid-Level
+1233,60,56+,Male,Divorced,4,Master,Marketing,7,Moderate (6-15 mi),Travel_Rarely,0,12,10,2,Mid-Level
+1234,32,26-35,Female,Married,3,Bachelor,Other,13,Moderate (6-15 mi),Travel_Frequently,1,2,4,1,Entry / Associate
+1235,32,26-35,Female,Single,2,College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,4,10,8,2,Mid-Level
+1237,36,36-45,Female,Divorced,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,2,17,6,3,Senior
+1238,33,26-35,Male,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,0,15,8,1,Entry / Associate
+1239,40,36-45,Female,Divorced,3,Bachelor,Technical Degree,10,Moderate (6-15 mi),Travel_Rarely,7,7,10,2,Mid-Level
+1240,25,18-25,Male,Single,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,0,5,10,2,Mid-Level
+1241,30,26-35,Male,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,0,12,8,1,Entry / Associate
+1242,42,36-45,Female,Married,5,Doctor,Medical,26,Far (16+ mi),Travel_Frequently,3,20,7,3,Senior
+1243,35,26-35,Female,Married,2,College,Marketing,8,Moderate (6-15 mi),Non-Travel,4,16,10,3,Senior
+1244,27,26-35,Male,Married,3,Bachelor,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,1,9,8,1,Entry / Associate
+1245,54,46-55,Female,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Frequently,7,33,6,3,Senior
+1246,44,36-45,Female,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,10,8,1,Entry / Associate
+1248,19,18-25,Female,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Non-Travel,1,1,8,1,Entry / Associate
+1249,29,26-35,Female,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,3,8,1,Entry / Associate
+1250,54,46-55,Male,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,3,36,7,4,Manager / Lead
+1251,31,26-35,Male,Married,2,College,Medical,11,Moderate (6-15 mi),Travel_Rarely,1,6,3,2,Mid-Level
+1252,31,26-35,Female,Single,3,Bachelor,Medical,24,Far (16+ mi),Travel_Rarely,1,10,3,2,Mid-Level
+1254,59,56+,Female,Single,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,5,13,10,2,Mid-Level
+1255,43,36-45,Male,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,3,25,7,5,Director / Executive
+1256,49,46-55,Male,Married,2,College,Medical,4,Near (1-5 mi),Travel_Rarely,2,23,5,5,Director / Executive
+1257,36,36-45,Male,Married,3,Bachelor,Technical Degree,3,Near (1-5 mi),Travel_Frequently,1,12,8,1,Entry / Associate
+1258,48,46-55,Male,Single,2,College,Technical Degree,2,Near (1-5 mi),Travel_Rarely,5,7,4,1,Entry / Associate
+1259,27,26-35,Male,Divorced,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,5,8,1,Entry / Associate
+1260,29,26-35,Male,Divorced,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,6,3,2,Mid-Level
+1263,48,46-55,Male,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,6,25,7,5,Director / Executive
+1264,29,26-35,Female,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,9,7,4,Manager / Lead
+1265,34,26-35,Female,Married,3,Bachelor,Technical Degree,20,Far (16+ mi),Travel_Rarely,0,2,8,1,Entry / Associate
+1267,44,36-45,Male,Married,3,Bachelor,Marketing,5,Near (1-5 mi),Travel_Rarely,7,26,9,5,Director / Executive
+1268,33,26-35,Male,Divorced,5,Doctor,Marketing,10,Moderate (6-15 mi),Travel_Rarely,0,10,10,3,Senior
+1269,19,18-25,Female,Single,3,Bachelor,Life Sciences,25,Far (16+ mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1270,23,18-25,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1273,25,18-25,Male,Single,1,Below College,Life Sciences,24,Far (16+ mi),Travel_Frequently,1,1,11,1,Entry / Associate
+1275,26,26-35,Male,Single,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,8,8,1,Entry / Associate
+1277,45,36-45,Female,Single,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Rarely,2,26,9,5,Director / Executive
+1278,55,46-55,Male,Divorced,1,Below College,Medical,8,Moderate (6-15 mi),Non-Travel,1,34,3,4,Manager / Lead
+1279,21,18-25,Female,Single,2,College,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,1,2,4,1,Entry / Associate
+1280,46,46-55,Female,Married,2,College,Marketing,4,Near (1-5 mi),Travel_Rarely,2,26,9,5,Director / Executive
+1281,34,26-35,Female,Single,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Rarely,0,4,10,2,Mid-Level
+1282,51,46-55,Male,Divorced,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Frequently,4,31,9,5,Director / Executive
+1283,59,56+,Male,Single,4,Master,Medical,18,Far (16+ mi),Travel_Rarely,6,25,6,3,Senior
+1285,34,26-35,Female,Divorced,3,Bachelor,Medical,19,Far (16+ mi),Travel_Frequently,4,15,4,2,Mid-Level
+1286,28,26-35,Male,Single,4,Master,Medical,1,Near (1-5 mi),Travel_Frequently,0,5,4,1,Entry / Associate
+1288,44,36-45,Male,Divorced,2,College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,26,5,5,Director / Executive
+1289,34,26-35,Male,Married,3,Bachelor,Life Sciences,11,Moderate (6-15 mi),Travel_Frequently,4,14,1,2,Mid-Level
+1291,35,26-35,Male,Married,1,Below College,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,0,4,8,1,Entry / Associate
+1292,42,36-45,Female,Married,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,6,18,8,2,Mid-Level
+1293,43,36-45,Female,Single,4,Master,Marketing,4,Near (1-5 mi),Travel_Rarely,3,23,10,3,Senior
+1294,36,36-45,Female,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,9,18,6,2,Mid-Level
+1295,44,36-45,Female,Married,3,Bachelor,Medical,15,Moderate (6-15 mi),Travel_Rarely,1,10,3,3,Senior
+1296,28,26-35,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,2,4,1,Entry / Associate
+1297,51,46-55,Female,Single,2,College,Medical,6,Moderate (6-15 mi),Travel_Frequently,0,8,4,1,Entry / Associate
+1298,30,26-35,Female,Single,2,College,Medical,9,Moderate (6-15 mi),Non-Travel,7,10,6,2,Mid-Level
+1299,29,26-35,Female,Divorced,3,Bachelor,Technical Degree,7,Moderate (6-15 mi),Travel_Rarely,3,10,4,1,Entry / Associate
+1301,28,26-35,Male,Single,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,2,5,8,1,Entry / Associate
+1303,25,18-25,Female,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,2,8,1,Entry / Associate
+1304,32,26-35,Male,Married,3,Bachelor,Medical,8,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1306,45,36-45,Female,Single,3,Bachelor,Medical,25,Far (16+ mi),Travel_Frequently,3,22,5,5,Director / Executive
+1307,39,36-45,Female,Divorced,4,Master,Medical,13,Moderate (6-15 mi),Travel_Rarely,6,21,5,4,Manager / Lead
+1308,58,56+,Male,Divorced,4,Master,Life Sciences,23,Far (16+ mi),Travel_Rarely,1,2,8,1,Entry / Associate
+1309,32,26-35,Male,Married,2,College,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,10,4,2,Mid-Level
+1310,39,36-45,Male,Single,3,Bachelor,Medical,23,Far (16+ mi),Travel_Rarely,0,6,8,1,Entry / Associate
+1311,30,26-35,Female,Married,3,Bachelor,Technical Degree,6,Moderate (6-15 mi),Travel_Rarely,0,10,4,2,Mid-Level
+1312,36,36-45,Female,Married,4,Master,Technical Degree,10,Moderate (6-15 mi),Travel_Rarely,3,10,3,3,Senior
+1314,46,46-55,Female,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,6,10,1,1,Entry / Associate
+1315,28,26-35,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Non-Travel,0,10,4,2,Mid-Level
+1317,50,46-55,Female,Married,3,Bachelor,Life Sciences,28,Far (16+ mi),Travel_Rarely,4,25,7,4,Manager / Lead
+1318,40,36-45,Male,Single,4,Master,Marketing,25,Far (16+ mi),Travel_Rarely,2,9,10,3,Senior
+1319,52,46-55,Male,Single,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,9,10,10,3,Senior
+1321,30,26-35,Female,Married,4,Master,Medical,17,Far (16+ mi),Travel_Rarely,1,9,5,3,Senior
+1322,39,36-45,Male,Single,2,College,Life Sciences,18,Far (16+ mi),Travel_Rarely,0,9,6,2,Mid-Level
+1324,31,26-35,Female,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Non-Travel,1,10,10,3,Senior
+1329,41,36-45,Male,Single,2,College,Medical,10,Moderate (6-15 mi),Non-Travel,1,19,10,2,Mid-Level
+1331,31,26-35,Female,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,3,11,1,Entry / Associate
+1333,44,36-45,Male,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,4,10,4,1,Entry / Associate
+1334,42,36-45,Male,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Non-Travel,0,21,5,4,Manager / Lead
+1336,55,46-55,Female,Married,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,4,23,5,5,Director / Executive
+1338,56,56+,Male,Single,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,6,36,2,5,Director / Executive
+1340,40,36-45,Male,Divorced,2,College,Life Sciences,16,Far (16+ mi),Non-Travel,9,6,8,1,Entry / Associate
+1344,34,26-35,Male,Divorced,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,0,10,3,3,Senior
+1346,40,36-45,Male,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,9,8,2,Mid-Level
+1349,41,36-45,Female,Divorced,3,Bachelor,Marketing,1,Near (1-5 mi),Travel_Frequently,0,10,10,2,Mid-Level
+1350,35,26-35,Male,Single,4,Master,Life Sciences,4,Near (1-5 mi),Travel_Frequently,1,9,8,2,Mid-Level
+1352,51,46-55,Male,Divorced,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,1,33,2,4,Manager / Lead
+1355,38,36-45,Female,Divorced,2,College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,3,11,10,2,Mid-Level
+1356,34,26-35,Female,Single,2,College,Medical,15,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1358,25,18-25,Male,Married,1,Below College,Medical,19,Far (16+ mi),Travel_Rarely,3,7,4,1,Entry / Associate
+1360,58,56+,Female,Married,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,7,31,6,3,Senior
+1361,40,36-45,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,7,4,1,Entry / Associate
+1362,36,36-45,Female,Married,3,Bachelor,Marketing,7,Moderate (6-15 mi),Travel_Frequently,2,17,10,2,Mid-Level
+1363,48,46-55,Male,Single,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,11,6,3,Senior
+1364,27,26-35,Female,Married,3,Bachelor,Medical,11,Moderate (6-15 mi),Travel_Rarely,8,5,11,1,Entry / Associate
+1367,51,46-55,Female,Single,2,College,Technical Degree,11,Moderate (6-15 mi),Travel_Rarely,3,29,6,4,Manager / Lead
+1368,18,18-25,Female,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Non-Travel,1,0,4,1,Entry / Associate
+1369,35,26-35,Female,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,0,10,4,2,Mid-Level
+1371,27,26-35,Male,Single,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,3,8,10,2,Mid-Level
+1372,55,46-55,Male,Single,4,Master,Marketing,13,Moderate (6-15 mi),Travel_Rarely,6,24,10,4,Manager / Lead
+1373,56,56+,Male,Married,3,Bachelor,Life Sciences,23,Far (16+ mi),Travel_Rarely,4,33,6,4,Manager / Lead
+1374,34,26-35,Female,Divorced,1,Below College,Technical Degree,26,Far (16+ mi),Non-Travel,1,5,8,1,Entry / Associate
+1375,40,36-45,Female,Divorced,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,5,15,3,2,Mid-Level
+1377,34,26-35,Male,Married,3,Bachelor,Medical,29,Far (16+ mi),Travel_Rarely,4,10,4,2,Mid-Level
+1379,31,26-35,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Frequently,7,3,11,1,Entry / Associate
+1380,35,26-35,Female,Married,4,Master,Marketing,18,Far (16+ mi),Travel_Frequently,0,5,10,2,Mid-Level
+1382,38,36-45,Male,Divorced,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,4,8,1,Entry / Associate
+1383,34,26-35,Female,Single,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Rarely,1,14,3,2,Mid-Level
+1387,28,26-35,Male,Married,3,Bachelor,Life Sciences,26,Far (16+ mi),Travel_Rarely,1,5,10,2,Mid-Level
+1389,31,26-35,Male,Married,4,Master,Medical,22,Far (16+ mi),Travel_Rarely,1,10,6,2,Mid-Level
+1390,39,36-45,Male,Married,4,Master,Life Sciences,21,Far (16+ mi),Travel_Rarely,3,8,10,2,Mid-Level
+1391,51,46-55,Male,Married,3,Bachelor,Marketing,2,Near (1-5 mi),Travel_Frequently,2,14,10,3,Senior
+1392,41,36-45,Female,Divorced,3,Bachelor,Life Sciences,22,Far (16+ mi),Travel_Frequently,3,12,8,2,Mid-Level
+1394,37,36-45,Male,Married,1,Below College,Life Sciences,4,Near (1-5 mi),Travel_Rarely,7,8,8,1,Entry / Associate
+1395,33,26-35,Male,Married,1,Below College,Life Sciences,5,Near (1-5 mi),Travel_Frequently,6,8,10,2,Mid-Level
+1396,32,26-35,Male,Married,1,Below College,Marketing,2,Near (1-5 mi),Travel_Rarely,0,4,10,2,Mid-Level
+1397,39,36-45,Male,Married,2,College,Life Sciences,25,Far (16+ mi),Non-Travel,3,13,3,3,Senior
+1399,25,18-25,Male,Married,1,Below College,Life Sciences,18,Far (16+ mi),Travel_Rarely,2,6,10,2,Mid-Level
+1401,52,46-55,Female,Married,2,College,Medical,28,Far (16+ mi),Travel_Frequently,2,24,6,4,Manager / Lead
+1402,43,36-45,Female,Single,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,1,20,8,2,Mid-Level
+1403,27,26-35,Female,Married,3,Bachelor,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,6,10,2,Mid-Level
+1405,27,26-35,Female,Single,4,Master,Life Sciences,17,Far (16+ mi),Travel_Rarely,1,8,8,1,Entry / Associate
+1407,26,26-35,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,0,5,8,1,Entry / Associate
+1408,42,36-45,Female,Married,3,Bachelor,Human Resources,10,Moderate (6-15 mi),Travel_Rarely,0,21,2,4,Manager / Lead
+1409,52,46-55,Female,Married,4,Master,Other,8,Moderate (6-15 mi),Travel_Rarely,9,12,4,1,Entry / Associate
+1411,37,36-45,Female,Single,3,Bachelor,Medical,11,Moderate (6-15 mi),Travel_Rarely,4,8,4,1,Entry / Associate
+1412,35,26-35,Male,Single,2,College,Life Sciences,18,Far (16+ mi),Travel_Frequently,2,10,6,3,Senior
+1415,25,18-25,Male,Married,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,4,7,4,1,Entry / Associate
+1417,26,26-35,Male,Single,3,Bachelor,Other,7,Moderate (6-15 mi),Travel_Rarely,0,8,4,1,Entry / Associate
+1419,29,26-35,Male,Single,3,Bachelor,Other,17,Far (16+ mi),Travel_Rarely,1,10,1,3,Senior
+1420,49,46-55,Male,Single,2,College,Life Sciences,28,Far (16+ mi),Travel_Frequently,3,20,4,2,Mid-Level
+1421,29,26-35,Female,Single,1,Below College,Other,14,Moderate (6-15 mi),Travel_Frequently,0,9,3,3,Senior
+1422,54,46-55,Female,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,6,29,7,4,Manager / Lead
+1423,58,56+,Female,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,3,32,7,5,Director / Executive
+1424,55,46-55,Male,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,2,31,7,4,Manager / Lead
+1425,36,36-45,Female,Single,4,Master,Marketing,3,Near (1-5 mi),Travel_Rarely,3,15,10,2,Mid-Level
+1427,31,26-35,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,1,11,1,Entry / Associate
+1428,30,26-35,Female,Divorced,4,Master,Marketing,7,Moderate (6-15 mi),Travel_Rarely,7,8,10,2,Mid-Level
+1430,31,26-35,Female,Single,5,Doctor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,3,9,7,4,Manager / Lead
+1431,34,26-35,Male,Divorced,4,Master,Other,1,Near (1-5 mi),Travel_Frequently,5,10,8,1,Entry / Associate
+1433,31,26-35,Female,Single,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1434,27,26-35,Male,Married,1,Below College,Life Sciences,11,Moderate (6-15 mi),Travel_Rarely,0,6,4,1,Entry / Associate
+1435,36,36-45,Male,Single,4,Master,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,10,4,2,Mid-Level
+1436,36,36-45,Female,Married,4,Master,Marketing,16,Far (16+ mi),Travel_Rarely,4,11,10,2,Mid-Level
+1438,47,46-55,Male,Married,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,7,17,8,1,Entry / Associate
+1439,25,18-25,Male,Married,2,College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,3,6,11,1,Entry / Associate
+1440,37,36-45,Male,Single,2,College,Technical Degree,5,Near (1-5 mi),Non-Travel,0,7,4,1,Entry / Associate
+1441,56,56+,Female,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,2,5,8,1,Entry / Associate
+1443,47,46-55,Female,Married,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,3,26,7,4,Manager / Lead
+1445,24,18-25,Female,Married,1,Below College,Medical,4,Near (1-5 mi),Travel_Rarely,1,5,10,2,Mid-Level
+1446,32,26-35,Male,Married,5,Doctor,Marketing,7,Moderate (6-15 mi),Travel_Rarely,4,7,10,2,Mid-Level
+1447,34,26-35,Female,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,5,7,4,1,Entry / Associate
+1448,41,36-45,Male,Married,5,Doctor,Medical,5,Near (1-5 mi),Travel_Rarely,2,7,8,1,Entry / Associate
+1449,40,36-45,Male,Divorced,4,Master,Other,9,Moderate (6-15 mi),Non-Travel,3,11,4,2,Mid-Level
+1453,31,26-35,Male,Divorced,2,College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,1,13,10,3,Senior
+1457,46,46-55,Male,Divorced,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,4,28,10,3,Senior
+1458,39,36-45,Female,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Non-Travel,2,11,4,1,Entry / Associate
+1459,31,26-35,Female,Single,5,Doctor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,10,6,3,Senior
+1460,45,36-45,Male,Divorced,3,Bachelor,Medical,20,Far (16+ mi),Travel_Rarely,2,24,3,3,Senior
+1461,31,26-35,Female,Single,2,College,Medical,8,Moderate (6-15 mi),Travel_Rarely,9,8,1,1,Entry / Associate
+1464,31,26-35,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Frequently,6,7,4,1,Entry / Associate
+1465,45,36-45,Male,Married,3,Bachelor,Technical Degree,29,Far (16+ mi),Travel_Rarely,4,10,6,3,Senior
+1466,48,46-55,Male,Divorced,3,Bachelor,Marketing,7,Moderate (6-15 mi),Travel_Rarely,4,15,10,2,Mid-Level
+1467,34,26-35,Female,Married,4,Master,Technical Degree,9,Moderate (6-15 mi),Travel_Rarely,1,2,1,1,Entry / Associate
+1468,40,36-45,Male,Divorced,1,Below College,Medical,8,Moderate (6-15 mi),Non-Travel,2,16,7,3,Senior
+1469,28,26-35,Male,Single,3,Bachelor,Medical,5,Near (1-5 mi),Travel_Rarely,0,6,10,2,Mid-Level
+1471,44,36-45,Male,Single,3,Bachelor,Life Sciences,5,Near (1-5 mi),Non-Travel,3,7,4,1,Entry / Associate
+1472,53,46-55,Male,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,4,35,7,4,Manager / Lead
+1473,49,46-55,Male,Married,4,Master,Technical Degree,5,Near (1-5 mi),Travel_Rarely,2,20,3,2,Mid-Level
+1474,40,36-45,Male,Divorced,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,2,8,8,1,Entry / Associate
+1475,44,36-45,Male,Single,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Rarely,1,6,8,1,Entry / Associate
+1477,33,26-35,Male,Married,3,Bachelor,Medical,7,Moderate (6-15 mi),Travel_Frequently,0,5,10,2,Mid-Level
+1478,34,26-35,Male,Single,3,Bachelor,Other,3,Near (1-5 mi),Travel_Rarely,3,15,10,2,Mid-Level
+1479,30,26-35,Male,Married,1,Below College,Life Sciences,16,Far (16+ mi),Travel_Rarely,8,4,10,2,Mid-Level
+1480,42,36-45,Female,Single,2,College,Medical,9,Moderate (6-15 mi),Travel_Frequently,1,12,4,1,Entry / Associate
+1481,44,36-45,Female,Married,5,Doctor,Marketing,1,Near (1-5 mi),Travel_Frequently,7,11,10,2,Mid-Level
+1482,30,26-35,Male,Divorced,3,Bachelor,Technical Degree,7,Moderate (6-15 mi),Non-Travel,1,1,8,1,Entry / Associate
+1483,57,56+,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,13,8,2,Mid-Level
+1484,49,46-55,Male,Divorced,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,3,29,3,3,Senior
+1485,34,26-35,Male,Divorced,3,Bachelor,Medical,15,Moderate (6-15 mi),Travel_Frequently,7,16,7,4,Manager / Lead
+1486,28,26-35,Male,Married,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Frequently,3,5,11,1,Entry / Associate
+1487,29,26-35,Female,Single,3,Bachelor,Technical Degree,13,Moderate (6-15 mi),Travel_Frequently,5,7,10,2,Mid-Level
+1489,34,26-35,Female,Single,4,Master,Medical,24,Far (16+ mi),Travel_Rarely,0,16,10,2,Mid-Level
+1492,35,26-35,Male,Married,1,Below College,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+1494,24,18-25,Male,Single,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Frequently,2,4,4,1,Entry / Associate
+1495,24,18-25,Female,Married,2,College,Life Sciences,13,Moderate (6-15 mi),Non-Travel,1,1,11,1,Entry / Associate
+1496,44,36-45,Male,Single,1,Below College,Medical,2,Near (1-5 mi),Travel_Frequently,5,16,6,3,Senior
+1497,29,26-35,Male,Divorced,3,Bachelor,Life Sciences,19,Far (16+ mi),Travel_Rarely,1,10,10,2,Mid-Level
+1499,30,26-35,Male,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,6,1,1,Entry / Associate
+1501,55,46-55,Male,Married,4,Master,Life Sciences,4,Near (1-5 mi),Travel_Rarely,0,4,3,2,Mid-Level
+1502,33,26-35,Female,Married,4,Master,Medical,4,Near (1-5 mi),Travel_Rarely,8,8,4,1,Entry / Associate
+1503,47,46-55,Female,Married,3,Bachelor,Medical,14,Moderate (6-15 mi),Travel_Rarely,3,11,10,2,Mid-Level
+1504,28,26-35,Male,Single,2,College,Medical,2,Near (1-5 mi),Travel_Frequently,7,8,4,1,Entry / Associate
+1506,28,26-35,Male,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1507,28,26-35,Male,Single,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,0,5,10,2,Mid-Level
+1509,49,46-55,Female,Married,2,College,Medical,3,Near (1-5 mi),Travel_Rarely,4,10,4,2,Mid-Level
+1513,29,26-35,Female,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,0,4,4,1,Entry / Associate
+1514,28,26-35,Male,Married,1,Below College,Life Sciences,29,Far (16+ mi),Travel_Rarely,1,8,6,2,Mid-Level
+1515,33,26-35,Male,Single,5,Doctor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,2,14,3,2,Mid-Level
+1516,32,26-35,Male,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,2,10,5,3,Senior
+1520,54,46-55,Female,Divorced,4,Master,Medical,11,Moderate (6-15 mi),Travel_Frequently,3,26,5,4,Manager / Lead
+1522,29,26-35,Male,Single,4,Master,Technical Degree,1,Near (1-5 mi),Travel_Rarely,6,11,8,1,Entry / Associate
+1523,44,36-45,Male,Married,3,Bachelor,Life Sciences,28,Far (16+ mi),Travel_Rarely,3,24,7,4,Manager / Lead
+1525,39,36-45,Female,Single,3,Bachelor,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,4,9,6,3,Senior
+1527,46,46-55,Female,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,8,23,9,4,Manager / Lead
+1529,35,26-35,Female,Single,3,Bachelor,Life Sciences,16,Far (16+ mi),Travel_Rarely,1,11,3,3,Senior
+1533,23,18-25,Male,Single,1,Below College,Life Sciences,20,Far (16+ mi),Travel_Rarely,0,5,4,2,Mid-Level
+1534,40,36-45,Male,Single,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,3,15,4,1,Entry / Associate
+1535,34,26-35,Male,Married,3,Bachelor,Technical Degree,1,Near (1-5 mi),Travel_Rarely,1,10,10,3,Senior
+1537,31,26-35,Female,Single,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Frequently,1,7,8,1,Entry / Associate
+1539,50,46-55,Male,Single,5,Doctor,Medical,22,Far (16+ mi),Travel_Frequently,1,32,7,4,Manager / Lead
+1541,34,26-35,Male,Married,2,College,Technical Degree,7,Moderate (6-15 mi),Travel_Rarely,0,12,11,1,Entry / Associate
+1542,42,36-45,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,4,4,4,1,Entry / Associate
+1543,37,36-45,Male,Married,3,Bachelor,Medical,13,Moderate (6-15 mi),Travel_Rarely,1,10,8,2,Mid-Level
+1544,29,26-35,Female,Married,1,Below College,Other,8,Moderate (6-15 mi),Travel_Rarely,3,9,3,2,Mid-Level
+1545,33,26-35,Male,Single,3,Bachelor,Life Sciences,25,Far (16+ mi),Travel_Rarely,1,5,6,2,Mid-Level
+1546,45,36-45,Male,Married,3,Bachelor,Technical Degree,28,Far (16+ mi),Travel_Rarely,4,8,8,1,Entry / Associate
+1547,42,36-45,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Frequently,2,24,3,3,Senior
+1548,40,36-45,Male,Married,2,College,Medical,9,Moderate (6-15 mi),Travel_Rarely,0,9,10,2,Mid-Level
+1549,33,26-35,Male,Married,4,Master,Life Sciences,28,Far (16+ mi),Travel_Rarely,1,15,4,2,Mid-Level
+1550,40,36-45,Male,Single,2,College,Medical,6,Moderate (6-15 mi),Travel_Rarely,1,21,2,4,Manager / Lead
+1551,24,18-25,Male,Divorced,2,College,Technical Degree,21,Far (16+ mi),Travel_Rarely,0,2,4,1,Entry / Associate
+1552,40,36-45,Male,Divorced,2,College,Life Sciences,8,Moderate (6-15 mi),Non-Travel,3,8,3,2,Mid-Level
+1553,45,36-45,Male,Divorced,4,Master,Technical Degree,1,Near (1-5 mi),Travel_Rarely,1,10,3,3,Senior
+1554,35,26-35,Female,Married,4,Master,Life Sciences,28,Far (16+ mi),Travel_Rarely,0,6,11,1,Entry / Associate
+1555,32,26-35,Female,Married,2,College,Life Sciences,5,Near (1-5 mi),Travel_Rarely,3,12,8,2,Mid-Level
+1556,36,36-45,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,3,7,11,1,Entry / Associate
+1557,48,46-55,Female,Divorced,4,Master,Life Sciences,16,Far (16+ mi),Travel_Rarely,8,18,10,2,Mid-Level
+1558,29,26-35,Male,Married,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,6,5,8,1,Entry / Associate
+1560,33,26-35,Male,Married,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,2,8,10,2,Mid-Level
+1562,30,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1563,38,36-45,Male,Married,4,Master,Human Resources,10,Moderate (6-15 mi),Travel_Frequently,3,10,1,2,Mid-Level
+1564,35,26-35,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,3,4,1,Entry / Associate
+1568,30,26-35,Male,Married,4,Master,Technical Degree,29,Far (16+ mi),Travel_Rarely,3,9,10,3,Senior
+1569,35,26-35,Female,Divorced,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1572,53,46-55,Female,Married,5,Doctor,Technical Degree,2,Near (1-5 mi),Travel_Rarely,0,34,6,3,Senior
+1573,38,36-45,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,4,7,6,2,Mid-Level
+1574,32,26-35,Male,Married,4,Master,Technical Degree,1,Near (1-5 mi),Non-Travel,4,9,8,2,Mid-Level
+1576,48,46-55,Female,Married,4,Master,Other,15,Moderate (6-15 mi),Travel_Rarely,8,10,8,1,Entry / Associate
+1577,34,26-35,Male,Single,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1578,55,46-55,Male,Married,5,Doctor,Marketing,26,Far (16+ mi),Travel_Rarely,1,36,9,5,Director / Executive
+1580,34,26-35,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,9,9,8,2,Mid-Level
+1581,26,26-35,Female,Married,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1582,38,36-45,Male,Married,3,Bachelor,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,0,10,10,2,Mid-Level
+1583,38,36-45,Female,Single,3,Bachelor,Life Sciences,16,Far (16+ mi),Travel_Rarely,2,8,10,2,Mid-Level
+1585,36,36-45,Female,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,6,15,10,2,Mid-Level
+1586,29,26-35,Male,Single,1,Below College,Medical,3,Near (1-5 mi),Travel_Rarely,1,10,4,1,Entry / Associate
+1587,35,26-35,Female,Single,4,Master,Medical,10,Moderate (6-15 mi),Travel_Rarely,3,10,3,2,Mid-Level
+1588,39,36-45,Male,Married,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,2,11,10,3,Senior
+1590,29,26-35,Male,Divorced,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,6,3,2,Mid-Level
+1591,50,46-55,Male,Married,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,4,27,9,5,Director / Executive
+1592,23,18-25,Male,Married,3,Bachelor,Technical Degree,10,Moderate (6-15 mi),Travel_Rarely,2,4,8,1,Entry / Associate
+1594,36,36-45,Male,Married,4,Master,Life Sciences,6,Moderate (6-15 mi),Travel_Frequently,3,9,4,2,Mid-Level
+1595,42,36-45,Male,Single,2,College,Other,9,Moderate (6-15 mi),Travel_Rarely,8,24,5,5,Director / Executive
+1596,35,26-35,Male,Married,3,Bachelor,Life Sciences,28,Far (16+ mi),Travel_Rarely,1,10,4,2,Mid-Level
+1597,34,26-35,Male,Married,4,Master,Technical Degree,10,Moderate (6-15 mi),Travel_Frequently,1,8,3,2,Mid-Level
+1598,40,36-45,Female,Married,2,College,Life Sciences,14,Moderate (6-15 mi),Travel_Rarely,1,5,10,2,Mid-Level
+1599,43,36-45,Male,Divorced,3,Bachelor,Technical Degree,27,Far (16+ mi),Travel_Rarely,5,8,4,1,Entry / Associate
+1601,35,26-35,Male,Married,2,College,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1602,46,46-55,Male,Single,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,27,9,4,Manager / Lead
+1604,28,26-35,Male,Married,3,Bachelor,Medical,24,Far (16+ mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1605,22,18-25,Female,Married,2,College,Other,26,Far (16+ mi),Non-Travel,1,4,8,1,Entry / Associate
+1606,50,46-55,Male,Married,5,Doctor,Medical,20,Far (16+ mi),Travel_Frequently,2,32,3,4,Manager / Lead
+1607,32,26-35,Female,Married,4,Master,Other,5,Near (1-5 mi),Travel_Rarely,3,6,8,1,Entry / Associate
+1608,44,36-45,Female,Divorced,3,Bachelor,Medical,7,Moderate (6-15 mi),Travel_Rarely,0,23,7,5,Director / Executive
+1609,30,26-35,Male,Married,3,Bachelor,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+1611,45,36-45,Female,Single,5,Doctor,Medical,5,Near (1-5 mi),Travel_Rarely,1,10,4,2,Mid-Level
+1612,45,36-45,Male,Married,3,Bachelor,Marketing,26,Far (16+ mi),Non-Travel,1,10,10,2,Mid-Level
+1613,31,26-35,Male,Single,4,Master,Other,2,Near (1-5 mi),Travel_Frequently,7,10,10,2,Mid-Level
+1614,36,36-45,Female,Married,4,Master,Life Sciences,12,Moderate (6-15 mi),Travel_Rarely,9,7,6,2,Mid-Level
+1615,34,26-35,Male,Divorced,4,Master,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,1,9,6,2,Mid-Level
+1617,49,46-55,Female,Married,4,Master,Life Sciences,25,Far (16+ mi),Travel_Rarely,1,10,4,1,Entry / Associate
+1618,39,36-45,Male,Married,5,Doctor,Medical,10,Moderate (6-15 mi),Travel_Rarely,2,10,6,2,Mid-Level
+1619,27,26-35,Male,Divorced,3,Bachelor,Other,19,Far (16+ mi),Travel_Rarely,1,7,4,1,Entry / Associate
+1621,35,26-35,Male,Married,5,Doctor,Life Sciences,18,Far (16+ mi),Travel_Rarely,1,16,8,2,Mid-Level
+1622,28,26-35,Female,Divorced,3,Bachelor,Medical,27,Far (16+ mi),Travel_Rarely,0,6,6,2,Mid-Level
+1623,21,18-25,Male,Single,1,Below College,Medical,5,Near (1-5 mi),Travel_Rarely,1,3,8,1,Entry / Associate
+1624,18,18-25,Female,Single,2,College,Medical,3,Near (1-5 mi),Travel_Frequently,1,0,11,1,Entry / Associate
+1625,47,46-55,Female,Married,4,Master,Life Sciences,26,Far (16+ mi),Travel_Rarely,3,27,2,5,Director / Executive
+1627,39,36-45,Male,Divorced,2,College,Medical,3,Near (1-5 mi),Travel_Rarely,0,11,4,2,Mid-Level
+1628,40,36-45,Female,Married,3,Bachelor,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,1,18,6,3,Senior
+1630,35,26-35,Female,Married,4,Master,Life Sciences,8,Moderate (6-15 mi),Non-Travel,1,15,3,2,Mid-Level
+1631,37,36-45,Male,Married,3,Bachelor,Life Sciences,19,Far (16+ mi),Travel_Rarely,3,9,6,2,Mid-Level
+1633,39,36-45,Female,Single,3,Bachelor,Medical,4,Near (1-5 mi),Travel_Frequently,0,10,6,2,Mid-Level
+1635,45,36-45,Female,Divorced,2,College,Other,2,Near (1-5 mi),Travel_Rarely,1,10,6,2,Mid-Level
+1638,38,36-45,Female,Married,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,3,10,6,3,Senior
+1639,35,26-35,Male,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,9,15,10,3,Senior
+1640,37,36-45,Female,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,8,8,1,Entry / Associate
+1641,40,36-45,Female,Single,3,Bachelor,Life Sciences,16,Far (16+ mi),Travel_Rarely,6,18,6,3,Senior
+1642,44,36-45,Male,Married,5,Doctor,Human Resources,1,Near (1-5 mi),Travel_Frequently,4,14,1,2,Mid-Level
+1644,48,46-55,Male,Married,5,Doctor,Medical,4,Near (1-5 mi),Travel_Frequently,2,23,5,4,Manager / Lead
+1645,35,26-35,Male,Divorced,2,College,Medical,15,Moderate (6-15 mi),Travel_Rarely,6,7,10,2,Mid-Level
+1646,24,18-25,Female,Single,1,Below College,Technical Degree,2,Near (1-5 mi),Travel_Frequently,1,6,8,1,Entry / Associate
+1647,27,26-35,Female,Married,3,Bachelor,Medical,8,Moderate (6-15 mi),Travel_Rarely,7,5,8,1,Entry / Associate
+1648,27,26-35,Male,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Frequently,2,6,8,1,Entry / Associate
+1649,40,36-45,Male,Single,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,3,10,4,1,Entry / Associate
+1650,29,26-35,Male,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,9,8,10,2,Mid-Level
+1651,36,36-45,Female,Married,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Rarely,4,9,3,3,Senior
+1653,25,18-25,Male,Divorced,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,7,6,2,Mid-Level
+1654,39,36-45,Male,Married,3,Bachelor,Medical,12,Moderate (6-15 mi),Travel_Rarely,4,7,6,2,Mid-Level
+1655,49,46-55,Female,Married,4,Master,Other,22,Far (16+ mi),Travel_Rarely,3,27,7,4,Manager / Lead
+1656,50,46-55,Female,Divorced,5,Doctor,Life Sciences,17,Far (16+ mi),Travel_Rarely,5,19,7,3,Senior
+1657,20,18-25,Female,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+1658,34,26-35,Female,Divorced,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,1,11,8,2,Mid-Level
+1659,36,36-45,Male,Single,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,2,15,4,1,Entry / Associate
+1661,49,46-55,Female,Married,1,Below College,Life Sciences,6,Moderate (6-15 mi),Travel_Rarely,2,30,3,4,Manager / Lead
+1662,36,36-45,Female,Married,4,Master,Medical,1,Near (1-5 mi),Non-Travel,0,4,6,2,Mid-Level
+1664,36,36-45,Male,Divorced,2,College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,6,13,3,2,Mid-Level
+1665,54,46-55,Female,Married,5,Doctor,Medical,22,Far (16+ mi),Travel_Rarely,3,36,5,4,Manager / Lead
+1666,43,36-45,Male,Married,2,College,Life Sciences,15,Moderate (6-15 mi),Travel_Rarely,1,14,7,4,Manager / Lead
+1667,35,26-35,Male,Single,4,Master,Other,12,Moderate (6-15 mi),Travel_Frequently,3,13,10,2,Mid-Level
+1668,38,36-45,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,7,19,8,2,Mid-Level
+1669,29,26-35,Male,Divorced,3,Bachelor,Medical,5,Near (1-5 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1670,33,26-35,Male,Divorced,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,1,6,10,2,Mid-Level
+1671,32,26-35,Male,Divorced,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,0,10,8,2,Mid-Level
+1673,31,26-35,Female,Married,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1674,49,46-55,Female,Divorced,3,Bachelor,Medical,16,Far (16+ mi),Travel_Rarely,4,17,4,1,Entry / Associate
+1675,38,36-45,Female,Single,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Frequently,1,4,4,1,Entry / Associate
+1676,47,46-55,Female,Divorced,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,6,29,9,4,Manager / Lead
+1677,49,46-55,Male,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,23,5,4,Manager / Lead
+1678,41,36-45,Male,Single,2,College,Life Sciences,23,Far (16+ mi),Travel_Rarely,3,21,10,3,Senior
+1680,20,18-25,Male,Single,1,Below College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+1681,33,26-35,Female,Divorced,3,Bachelor,Life Sciences,16,Far (16+ mi),Non-Travel,1,7,10,2,Mid-Level
+1682,36,36-45,Male,Married,4,Master,Life Sciences,26,Far (16+ mi),Travel_Rarely,6,10,3,2,Mid-Level
+1683,44,36-45,Female,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,8,1,1,Entry / Associate
+1684,23,18-25,Male,Single,1,Below College,Medical,8,Moderate (6-15 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+1687,38,36-45,Female,Married,2,College,Medical,4,Near (1-5 mi),Travel_Rarely,7,7,4,1,Entry / Associate
+1689,53,46-55,Male,Married,4,Master,Medical,24,Far (16+ mi),Travel_Rarely,3,11,3,3,Senior
+1691,48,46-55,Female,Married,2,College,Medical,7,Moderate (6-15 mi),Travel_Frequently,2,19,11,1,Entry / Associate
+1692,32,26-35,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1693,26,26-35,Male,Single,3,Bachelor,Medical,7,Moderate (6-15 mi),Non-Travel,1,7,4,1,Entry / Associate
+1694,55,46-55,Male,Divorced,3,Bachelor,Technical Degree,22,Far (16+ mi),Travel_Rarely,5,8,8,1,Entry / Associate
+1696,34,26-35,Male,Married,2,College,Medical,5,Near (1-5 mi),Travel_Rarely,1,15,4,2,Mid-Level
+1697,60,56+,Male,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,3,19,3,3,Senior
+1698,33,26-35,Male,Married,3,Bachelor,Medical,21,Far (16+ mi),Travel_Rarely,1,14,4,1,Entry / Associate
+1700,37,36-45,Male,Divorced,4,Master,Medical,1,Near (1-5 mi),Travel_Frequently,1,6,10,2,Mid-Level
+1701,34,26-35,Female,Married,3,Bachelor,Life Sciences,19,Far (16+ mi),Travel_Rarely,1,10,8,1,Entry / Associate
+1702,23,18-25,Male,Divorced,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,3,11,1,Entry / Associate
+1703,44,36-45,Female,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,9,3,3,Senior
+1704,35,26-35,Male,Single,4,Master,Medical,2,Near (1-5 mi),Travel_Frequently,0,6,8,1,Entry / Associate
+1706,43,36-45,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1707,24,18-25,Male,Married,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,5,8,1,Entry / Associate
+1708,41,36-45,Male,Single,3,Bachelor,Marketing,6,Moderate (6-15 mi),Travel_Rarely,1,10,10,3,Senior
+1709,29,26-35,Female,Married,4,Master,Medical,9,Moderate (6-15 mi),Travel_Rarely,9,9,4,1,Entry / Associate
+1710,36,36-45,Female,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,3,17,11,2,Mid-Level
+1712,45,36-45,Male,Married,1,Below College,Life Sciences,1,Near (1-5 mi),Non-Travel,3,25,3,3,Senior
+1714,24,18-25,Male,Married,1,Below College,Human Resources,22,Far (16+ mi),Travel_Rarely,1,1,1,1,Entry / Associate
+1716,47,46-55,Male,Married,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Travel_Frequently,7,25,10,4,Manager / Lead
+1718,26,26-35,Male,Married,4,Master,Medical,17,Far (16+ mi),Travel_Rarely,1,3,4,1,Entry / Associate
+1719,45,36-45,Female,Single,2,College,Technical Degree,28,Far (16+ mi),Travel_Rarely,1,21,7,4,Manager / Lead
+1720,32,26-35,Male,Married,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Frequently,6,10,8,1,Entry / Associate
+1721,31,26-35,Male,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,1,6,4,1,Entry / Associate
+1722,41,36-45,Male,Married,3,Bachelor,Human Resources,4,Near (1-5 mi),Non-Travel,6,10,1,2,Mid-Level
+1724,40,36-45,Female,Married,2,College,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,2,18,6,2,Mid-Level
+1725,24,18-25,Male,Divorced,1,Below College,Medical,29,Far (16+ mi),Travel_Rarely,1,6,4,1,Entry / Associate
+1727,46,46-55,Male,Single,4,Master,Life Sciences,13,Moderate (6-15 mi),Travel_Rarely,6,19,3,2,Mid-Level
+1728,35,26-35,Male,Married,4,Master,Life Sciences,27,Far (16+ mi),Travel_Rarely,2,17,6,2,Mid-Level
+1729,30,26-35,Male,Married,1,Below College,Life Sciences,16,Far (16+ mi),Travel_Rarely,1,10,8,1,Entry / Associate
+1731,47,46-55,Male,Married,4,Master,Marketing,2,Near (1-5 mi),Non-Travel,7,4,10,2,Mid-Level
+1732,46,46-55,Male,Divorced,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,4,13,10,3,Senior
+1733,36,36-45,Male,Divorced,5,Doctor,Marketing,13,Moderate (6-15 mi),Travel_Rarely,5,16,10,2,Mid-Level
+1734,32,26-35,Male,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,6,10,10,2,Mid-Level
+1735,23,18-25,Female,Single,1,Below College,Medical,4,Near (1-5 mi),Travel_Rarely,1,3,4,1,Entry / Associate
+1736,31,26-35,Female,Single,1,Below College,Technical Degree,24,Far (16+ mi),Travel_Frequently,2,9,6,2,Mid-Level
+1737,39,36-45,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Non-Travel,1,9,4,2,Mid-Level
+1739,32,26-35,Male,Married,3,Bachelor,Life Sciences,19,Far (16+ mi),Travel_Rarely,3,10,10,3,Senior
+1740,40,36-45,Male,Single,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,1,21,9,5,Director / Executive
+1744,45,36-45,Female,Married,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,4,9,1,3,Senior
+1745,30,26-35,Female,Single,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Frequently,0,10,8,1,Entry / Associate
+1746,24,18-25,Male,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Frequently,0,3,1,1,Entry / Associate
+1747,30,26-35,Female,Divorced,3,Bachelor,Human Resources,8,Moderate (6-15 mi),Travel_Frequently,6,6,1,1,Entry / Associate
+1749,31,26-35,Male,Married,3,Bachelor,Technical Degree,5,Near (1-5 mi),Travel_Rarely,1,6,10,2,Mid-Level
+1751,27,26-35,Female,Single,3,Bachelor,Medical,8,Moderate (6-15 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+1752,29,26-35,Female,Single,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+1753,29,26-35,Male,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,8,10,3,2,Mid-Level
+1754,30,26-35,Male,Divorced,2,College,Marketing,15,Moderate (6-15 mi),Travel_Rarely,2,12,10,3,Senior
+1755,34,26-35,Male,Married,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,0,6,8,1,Entry / Associate
+1756,33,26-35,Female,Single,3,Bachelor,Marketing,2,Near (1-5 mi),Non-Travel,8,13,10,2,Mid-Level
+1757,49,46-55,Female,Single,4,Master,Marketing,11,Moderate (6-15 mi),Travel_Rarely,3,8,10,2,Mid-Level
+1758,33,26-35,Female,Single,3,Bachelor,Life Sciences,16,Far (16+ mi),Travel_Rarely,2,11,10,3,Senior
+1760,38,36-45,Female,Married,2,College,Medical,2,Near (1-5 mi),Travel_Frequently,4,9,4,1,Entry / Associate
+1761,31,26-35,Male,Married,4,Master,Marketing,16,Far (16+ mi),Travel_Rarely,2,10,10,3,Senior
+1762,29,26-35,Female,Divorced,3,Bachelor,Technical Degree,4,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1763,30,26-35,Male,Married,3,Bachelor,Life Sciences,16,Far (16+ mi),Travel_Rarely,3,10,3,2,Mid-Level
+1764,32,26-35,Male,Single,4,Master,Technical Degree,5,Near (1-5 mi),Non-Travel,2,12,8,1,Entry / Associate
+1766,38,36-45,Male,Married,3,Bachelor,Medical,18,Far (16+ mi),Travel_Rarely,3,15,3,2,Mid-Level
+1767,43,36-45,Male,Married,3,Bachelor,Technical Degree,17,Far (16+ mi),Travel_Frequently,9,6,8,1,Entry / Associate
+1768,42,36-45,Male,Divorced,3,Bachelor,Medical,12,Moderate (6-15 mi),Travel_Rarely,8,7,4,1,Entry / Associate
+1770,55,46-55,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Rarely,8,34,7,5,Director / Executive
+1771,33,26-35,Male,Divorced,3,Bachelor,Technical Degree,4,Near (1-5 mi),Non-Travel,5,11,8,2,Mid-Level
+1772,41,36-45,Male,Divorced,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+1774,34,26-35,Male,Divorced,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Non-Travel,1,15,10,2,Mid-Level
+1775,53,46-55,Female,Married,4,Master,Medical,1,Near (1-5 mi),Non-Travel,4,27,6,4,Manager / Lead
+1778,43,36-45,Male,Single,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,10,1,1,Entry / Associate
+1779,34,26-35,Female,Single,2,College,Life Sciences,3,Near (1-5 mi),Travel_Rarely,5,6,10,2,Mid-Level
+1780,21,18-25,Male,Single,1,Below College,Marketing,7,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+1782,38,36-45,Female,Married,2,College,Other,6,Moderate (6-15 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+1783,22,18-25,Female,Married,1,Below College,Medical,8,Moderate (6-15 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1784,31,26-35,Female,Married,4,Master,Marketing,29,Far (16+ mi),Travel_Rarely,1,13,10,2,Mid-Level
+1786,51,46-55,Female,Married,3,Bachelor,Technical Degree,3,Near (1-5 mi),Travel_Rarely,2,15,5,3,Senior
+1787,37,36-45,Male,Married,2,College,Marketing,9,Moderate (6-15 mi),Travel_Rarely,1,5,10,2,Mid-Level
+1789,46,46-55,Male,Divorced,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,7,24,7,5,Director / Executive
+1790,36,36-45,Male,Married,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,7,15,3,3,Senior
+1792,44,36-45,Male,Divorced,2,College,Medical,1,Near (1-5 mi),Travel_Frequently,1,6,8,1,Entry / Associate
+1794,37,36-45,Male,Divorced,2,College,Other,8,Moderate (6-15 mi),Travel_Rarely,2,19,1,2,Mid-Level
+1797,35,26-35,Male,Single,3,Bachelor,Life Sciences,27,Far (16+ mi),Travel_Rarely,1,10,10,2,Mid-Level
+1798,33,26-35,Male,Married,4,Master,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,6,14,8,1,Entry / Associate
+1799,28,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,5,8,1,Entry / Associate
+1800,39,36-45,Male,Single,1,Below College,Medical,10,Moderate (6-15 mi),Travel_Rarely,7,9,7,3,Senior
+1801,46,46-55,Male,Single,2,College,Life Sciences,26,Far (16+ mi),Non-Travel,8,6,10,2,Mid-Level
+1802,40,36-45,Female,Married,2,College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,4,7,4,1,Entry / Associate
+1803,42,36-45,Male,Married,3,Bachelor,Medical,13,Moderate (6-15 mi),Travel_Rarely,5,10,3,2,Mid-Level
+1804,35,26-35,Male,Divorced,2,College,Medical,2,Near (1-5 mi),Non-Travel,2,15,6,2,Mid-Level
+1805,38,36-45,Male,Divorced,3,Bachelor,Human Resources,2,Near (1-5 mi),Non-Travel,5,13,1,1,Entry / Associate
+1807,34,26-35,Male,Married,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Frequently,4,11,4,2,Mid-Level
+1809,37,36-45,Male,Single,4,Master,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,10,6,2,Mid-Level
+1812,39,36-45,Male,Divorced,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Frequently,2,7,10,2,Mid-Level
+1813,43,36-45,Male,Single,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Non-Travel,4,7,8,1,Entry / Associate
+1814,41,36-45,Male,Single,3,Bachelor,Life Sciences,5,Near (1-5 mi),Travel_Rarely,3,11,3,2,Mid-Level
+1815,41,36-45,Female,Divorced,1,Below College,Marketing,4,Near (1-5 mi),Travel_Rarely,0,23,10,3,Senior
+1816,30,26-35,Female,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,9,9,6,3,Senior
+1818,26,26-35,Female,Married,2,College,Medical,20,Far (16+ mi),Travel_Rarely,0,6,1,1,Entry / Associate
+1821,46,46-55,Female,Married,2,College,Medical,21,Far (16+ mi),Travel_Rarely,4,13,3,2,Mid-Level
+1822,40,36-45,Female,Divorced,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,12,3,2,Mid-Level
+1823,34,26-35,Male,Married,2,College,Technical Degree,8,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1824,58,56+,Male,Divorced,3,Bachelor,Medical,2,Near (1-5 mi),Non-Travel,4,37,9,4,Manager / Lead
+1826,35,26-35,Male,Married,4,Master,Medical,23,Far (16+ mi),Travel_Rarely,0,6,4,1,Entry / Associate
+1827,47,46-55,Female,Divorced,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,8,28,6,3,Senior
+1829,40,36-45,Female,Divorced,3,Bachelor,Life Sciences,12,Moderate (6-15 mi),Travel_Rarely,2,15,3,2,Mid-Level
+1830,54,46-55,Female,Married,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,4,14,8,2,Mid-Level
+1833,31,26-35,Female,Married,4,Master,Marketing,7,Moderate (6-15 mi),Travel_Frequently,2,9,10,3,Senior
+1834,28,26-35,Female,Married,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,1,3,8,1,Entry / Associate
+1835,38,36-45,Female,Married,4,Master,Marketing,2,Near (1-5 mi),Travel_Rarely,2,20,11,2,Mid-Level
+1836,26,26-35,Male,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,1,5,10,2,Mid-Level
+1837,58,56+,Male,Married,4,Master,Life Sciences,15,Moderate (6-15 mi),Travel_Frequently,2,23,7,4,Manager / Lead
+1839,18,18-25,Female,Single,3,Bachelor,Medical,14,Moderate (6-15 mi),Non-Travel,1,0,8,1,Entry / Associate
+1842,31,26-35,Male,Married,5,Doctor,Human Resources,18,Far (16+ mi),Travel_Rarely,0,2,1,1,Entry / Associate
+1844,29,26-35,Male,Divorced,3,Bachelor,Human Resources,13,Moderate (6-15 mi),Travel_Rarely,4,4,1,1,Entry / Associate
+1845,45,36-45,Female,Married,4,Master,Life Sciences,2,Near (1-5 mi),Non-Travel,4,10,10,2,Mid-Level
+1847,36,36-45,Female,Married,4,Master,Other,2,Near (1-5 mi),Travel_Rarely,4,15,8,2,Mid-Level
+1849,43,36-45,Male,Married,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Frequently,1,7,10,2,Mid-Level
+1850,27,26-35,Female,Single,2,College,Life Sciences,5,Near (1-5 mi),Travel_Frequently,0,6,4,1,Entry / Associate
+1852,29,26-35,Male,Married,1,Below College,Medical,20,Far (16+ mi),Travel_Frequently,1,11,4,1,Entry / Associate
+1853,32,26-35,Male,Single,4,Master,Marketing,10,Moderate (6-15 mi),Travel_Frequently,8,4,10,2,Mid-Level
+1854,42,36-45,Male,Married,4,Master,Technical Degree,10,Moderate (6-15 mi),Non-Travel,3,10,8,1,Entry / Associate
+1856,47,46-55,Female,Single,4,Master,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,4,7,4,1,Entry / Associate
+1857,46,46-55,Male,Divorced,2,College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,3,12,6,3,Senior
+1858,28,26-35,Male,Divorced,2,College,Life Sciences,1,Near (1-5 mi),Non-Travel,1,3,1,1,Entry / Associate
+1859,29,26-35,Male,Divorced,1,Below College,Life Sciences,29,Far (16+ mi),Travel_Rarely,8,11,3,2,Mid-Level
+1860,42,36-45,Male,Single,3,Bachelor,Life Sciences,8,Moderate (6-15 mi),Travel_Rarely,4,8,4,1,Entry / Associate
+1862,32,26-35,Male,Single,4,Master,Marketing,2,Near (1-5 mi),Travel_Rarely,7,7,10,2,Mid-Level
+1863,46,46-55,Female,Divorced,3,Bachelor,Technical Degree,3,Near (1-5 mi),Travel_Rarely,2,25,10,4,Manager / Lead
+1864,27,26-35,Female,Married,1,Below College,Medical,23,Far (16+ mi),Travel_Rarely,1,9,11,2,Mid-Level
+1865,29,26-35,Male,Married,1,Below College,Medical,6,Moderate (6-15 mi),Travel_Rarely,1,1,1,1,Entry / Associate
+1866,43,36-45,Female,Married,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,7,21,5,5,Director / Executive
+1867,48,46-55,Male,Married,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,4,29,7,5,Director / Executive
+1868,29,26-35,Male,Single,2,College,Life Sciences,24,Far (16+ mi),Travel_Frequently,1,1,8,1,Entry / Associate
+1869,46,46-55,Female,Married,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,5,14,10,3,Senior
+1870,27,26-35,Female,Married,3,Bachelor,Life Sciences,15,Moderate (6-15 mi),Travel_Frequently,0,8,8,1,Entry / Associate
+1871,39,36-45,Male,Divorced,4,Master,Other,19,Far (16+ mi),Travel_Rarely,8,7,8,2,Mid-Level
+1873,55,46-55,Male,Married,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Rarely,8,19,8,1,Entry / Associate
+1875,28,26-35,Female,Married,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+1876,30,26-35,Male,Single,3,Bachelor,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,1,11,1,Entry / Associate
+1878,22,18-25,Male,Single,1,Below College,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1880,36,36-45,Female,Married,4,Master,Technical Degree,10,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1881,31,26-35,Male,Divorced,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Rarely,1,10,4,2,Mid-Level
+1882,34,26-35,Male,Married,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,2,9,10,3,Senior
+1883,29,26-35,Male,Single,3,Bachelor,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,3,11,4,1,Entry / Associate
+1885,37,36-45,Male,Married,4,Master,Medical,7,Moderate (6-15 mi),Travel_Rarely,5,16,8,2,Mid-Level
+1886,35,26-35,Female,Married,2,College,Other,16,Far (16+ mi),Travel_Rarely,0,4,6,2,Mid-Level
+1888,45,36-45,Female,Married,2,College,Life Sciences,25,Far (16+ mi),Travel_Rarely,0,10,6,2,Mid-Level
+1890,36,36-45,Male,Single,1,Below College,Human Resources,2,Near (1-5 mi),Travel_Frequently,1,10,1,2,Mid-Level
+1892,40,36-45,Male,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,2,22,5,4,Manager / Lead
+1893,26,26-35,Female,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,1,8,1,Entry / Associate
+1898,27,26-35,Female,Single,2,College,Medical,2,Near (1-5 mi),Travel_Rarely,0,9,10,2,Mid-Level
+1900,48,46-55,Female,Divorced,3,Bachelor,Medical,22,Far (16+ mi),Travel_Frequently,3,24,5,4,Manager / Lead
+1903,44,36-45,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,2,10,3,2,Mid-Level
+1905,34,26-35,Male,Married,4,Master,Technical Degree,16,Far (16+ mi),Non-Travel,1,5,8,1,Entry / Associate
+1907,56,56+,Male,Single,2,College,Life Sciences,24,Far (16+ mi),Travel_Rarely,1,5,4,1,Entry / Associate
+1908,36,36-45,Male,Married,2,College,Marketing,17,Far (16+ mi),Travel_Rarely,2,12,10,2,Mid-Level
+1909,41,36-45,Female,Married,3,Bachelor,Marketing,8,Moderate (6-15 mi),Travel_Rarely,5,14,10,2,Mid-Level
+1911,42,36-45,Male,Married,3,Bachelor,Medical,6,Moderate (6-15 mi),Travel_Rarely,9,18,7,3,Senior
+1912,31,26-35,Female,Divorced,2,College,Medical,10,Moderate (6-15 mi),Travel_Rarely,2,8,10,2,Mid-Level
+1915,34,26-35,Female,Married,1,Below College,Medical,3,Near (1-5 mi),Travel_Rarely,3,9,10,2,Mid-Level
+1916,31,26-35,Female,Divorced,3,Bachelor,Medical,4,Near (1-5 mi),Travel_Rarely,8,4,4,1,Entry / Associate
+1918,26,26-35,Male,Married,3,Bachelor,Other,6,Moderate (6-15 mi),Travel_Frequently,0,8,4,1,Entry / Associate
+1922,45,36-45,Male,Single,4,Master,Medical,1,Near (1-5 mi),Travel_Frequently,4,12,3,2,Mid-Level
+1924,33,26-35,Male,Single,4,Master,Marketing,10,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1927,28,26-35,Male,Married,2,College,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,7,10,2,Mid-Level
+1928,29,26-35,Male,Single,3,Bachelor,Technical Degree,24,Far (16+ mi),Travel_Frequently,1,1,11,1,Entry / Associate
+1929,39,36-45,Female,Married,4,Master,Life Sciences,21,Far (16+ mi),Non-Travel,6,10,10,2,Mid-Level
+1931,27,26-35,Male,Married,4,Master,Technical Degree,2,Near (1-5 mi),Travel_Rarely,1,6,8,1,Entry / Associate
+1932,34,26-35,Male,Married,4,Master,Other,22,Far (16+ mi),Travel_Frequently,1,16,8,2,Mid-Level
+1933,28,26-35,Female,Single,2,College,Marketing,13,Moderate (6-15 mi),Travel_Rarely,3,6,10,2,Mid-Level
+1934,47,46-55,Male,Married,4,Master,Technical Degree,14,Moderate (6-15 mi),Non-Travel,8,16,8,2,Mid-Level
+1935,56,56+,Female,Married,5,Doctor,Marketing,11,Moderate (6-15 mi),Travel_Rarely,4,6,10,2,Mid-Level
+1936,39,36-45,Male,Married,2,College,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,10,6,2,Mid-Level
+1937,38,36-45,Female,Divorced,3,Bachelor,Medical,8,Moderate (6-15 mi),Travel_Frequently,1,20,8,2,Mid-Level
+1938,58,56+,Female,Married,3,Bachelor,Life Sciences,21,Far (16+ mi),Travel_Rarely,4,29,9,4,Manager / Lead
+1939,32,26-35,Female,Single,2,College,Life Sciences,5,Near (1-5 mi),Travel_Frequently,3,8,8,1,Entry / Associate
+1940,38,36-45,Male,Divorced,2,College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,2,10,8,1,Entry / Associate
+1941,49,46-55,Male,Married,1,Below College,Life Sciences,2,Near (1-5 mi),Travel_Frequently,3,28,7,5,Director / Executive
+1943,42,36-45,Male,Divorced,4,Master,Marketing,12,Moderate (6-15 mi),Travel_Rarely,3,14,10,2,Mid-Level
+1944,27,26-35,Female,Married,3,Bachelor,Human Resources,22,Far (16+ mi),Travel_Frequently,1,1,1,1,Entry / Associate
+1945,35,26-35,Male,Married,4,Master,Medical,18,Far (16+ mi),Travel_Rarely,0,6,10,2,Mid-Level
+1947,28,26-35,Male,Single,3,Bachelor,Medical,16,Far (16+ mi),Non-Travel,1,5,8,1,Entry / Associate
+1948,31,26-35,Male,Divorced,2,College,Medical,3,Near (1-5 mi),Non-Travel,1,4,8,1,Entry / Associate
+1949,36,36-45,Male,Married,4,Master,Life Sciences,9,Moderate (6-15 mi),Non-Travel,1,5,4,1,Entry / Associate
+1950,34,26-35,Male,Single,3,Bachelor,Marketing,1,Near (1-5 mi),Travel_Rarely,1,14,10,3,Senior
+1951,34,26-35,Male,Divorced,4,Master,Medical,13,Moderate (6-15 mi),Travel_Rarely,1,9,10,3,Senior
+1952,26,26-35,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,0,8,4,1,Entry / Associate
+1954,29,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,6,3,2,Mid-Level
+1955,32,26-35,Female,Divorced,4,Master,Medical,15,Moderate (6-15 mi),Non-Travel,5,9,3,2,Mid-Level
+1956,31,26-35,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Frequently,1,10,8,2,Mid-Level
+1960,28,26-35,Male,Divorced,3,Bachelor,Technical Degree,17,Far (16+ mi),Travel_Rarely,5,6,4,1,Entry / Associate
+1961,38,36-45,Male,Single,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,4,20,11,1,Entry / Associate
+1962,35,26-35,Female,Married,4,Master,Life Sciences,7,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+1965,27,26-35,Male,Single,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Rarely,1,7,10,2,Mid-Level
+1966,32,26-35,Male,Single,4,Master,Life Sciences,5,Near (1-5 mi),Travel_Rarely,8,8,6,2,Mid-Level
+1967,31,26-35,Male,Married,4,Master,Marketing,26,Far (16+ mi),Travel_Frequently,1,10,10,2,Mid-Level
+1968,53,46-55,Male,Single,4,Master,Life Sciences,24,Far (16+ mi),Travel_Rarely,6,15,10,3,Senior
+1969,54,46-55,Female,Married,2,College,Life Sciences,9,Moderate (6-15 mi),Travel_Rarely,3,9,8,2,Mid-Level
+1970,33,26-35,Male,Divorced,2,College,Life Sciences,7,Moderate (6-15 mi),Travel_Frequently,1,9,3,2,Mid-Level
+1971,43,36-45,Male,Married,3,Bachelor,Life Sciences,11,Moderate (6-15 mi),Travel_Rarely,1,10,3,3,Senior
+1972,38,36-45,Male,Married,4,Master,Other,1,Near (1-5 mi),Travel_Frequently,0,7,1,1,Entry / Associate
+1973,55,46-55,Male,Married,4,Master,Human Resources,26,Far (16+ mi),Travel_Rarely,4,35,2,5,Director / Executive
+1974,31,26-35,Female,Divorced,1,Below College,Medical,2,Near (1-5 mi),Travel_Rarely,1,1,4,1,Entry / Associate
+1975,39,36-45,Male,Single,4,Master,Marketing,15,Moderate (6-15 mi),Travel_Rarely,0,21,10,4,Manager / Lead
+1976,42,36-45,Male,Single,2,College,Life Sciences,23,Far (16+ mi),Non-Travel,1,20,8,2,Mid-Level
+1979,31,26-35,Female,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Non-Travel,4,13,7,3,Senior
+1980,54,46-55,Female,Single,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,6,9,6,2,Mid-Level
+1981,24,18-25,Male,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,4,3,2,Mid-Level
+1982,23,18-25,Male,Single,2,College,Other,12,Moderate (6-15 mi),Travel_Rarely,1,5,4,1,Entry / Associate
+1985,40,36-45,Female,Married,3,Bachelor,Technical Degree,11,Moderate (6-15 mi),Travel_Frequently,1,10,4,2,Mid-Level
+1986,40,36-45,Female,Married,2,College,Marketing,2,Near (1-5 mi),Travel_Rarely,3,15,10,2,Mid-Level
+1987,25,18-25,Female,Married,3,Bachelor,Human Resources,2,Near (1-5 mi),Travel_Rarely,4,6,1,1,Entry / Associate
+1989,30,26-35,Male,Married,2,College,Medical,1,Near (1-5 mi),Travel_Rarely,1,12,4,1,Entry / Associate
+1992,25,18-25,Male,Divorced,1,Below College,Other,2,Near (1-5 mi),Travel_Rarely,6,7,4,1,Entry / Associate
+1993,47,46-55,Male,Single,3,Bachelor,Medical,25,Far (16+ mi),Travel_Rarely,2,25,3,3,Senior
+1994,33,26-35,Male,Divorced,2,College,Medical,1,Near (1-5 mi),Non-Travel,1,1,4,1,Entry / Associate
+1995,38,36-45,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,16,10,2,Mid-Level
+1996,31,26-35,Male,Married,2,College,Life Sciences,2,Near (1-5 mi),Travel_Rarely,0,3,11,1,Entry / Associate
+1997,38,36-45,Male,Married,4,Master,Life Sciences,6,Moderate (6-15 mi),Travel_Frequently,2,10,6,2,Mid-Level
+1998,42,36-45,Male,Divorced,4,Master,Life Sciences,18,Far (16+ mi),Travel_Rarely,6,9,8,2,Mid-Level
+1999,41,36-45,Male,Married,3,Bachelor,Life Sciences,1,Near (1-5 mi),Travel_Rarely,3,12,8,1,Entry / Associate
+2000,47,46-55,Female,Married,1,Below College,Medical,1,Near (1-5 mi),Non-Travel,0,14,7,3,Senior
+2003,35,26-35,Male,Married,4,Master,Medical,11,Moderate (6-15 mi),Travel_Rarely,7,5,4,1,Entry / Associate
+2007,22,18-25,Male,Single,2,College,Life Sciences,1,Near (1-5 mi),Travel_Rarely,0,4,8,1,Entry / Associate
+2008,35,26-35,Male,Single,4,Master,Medical,9,Moderate (6-15 mi),Travel_Rarely,1,10,8,2,Mid-Level
+2009,33,26-35,Female,Married,2,College,Medical,15,Moderate (6-15 mi),Travel_Rarely,0,10,3,2,Mid-Level
+2010,32,26-35,Female,Single,4,Master,Life Sciences,29,Far (16+ mi),Travel_Rarely,1,6,4,1,Entry / Associate
+2012,40,36-45,Male,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,8,8,4,1,Entry / Associate
+2013,32,26-35,Male,Married,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,0,3,11,1,Entry / Associate
+2014,39,36-45,Male,Single,1,Below College,Life Sciences,24,Far (16+ mi),Travel_Rarely,7,18,8,2,Mid-Level
+2015,38,36-45,Female,Married,3,Bachelor,Medical,10,Moderate (6-15 mi),Travel_Rarely,3,20,7,3,Senior
+2016,32,26-35,Female,Married,4,Master,Marketing,1,Near (1-5 mi),Travel_Rarely,1,14,10,3,Senior
+2017,37,36-45,Female,Married,3,Bachelor,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,16,7,3,Senior
+2018,25,18-25,Female,Divorced,2,College,Other,8,Moderate (6-15 mi),Travel_Rarely,0,6,10,2,Mid-Level
+2019,52,46-55,Male,Divorced,4,Master,Life Sciences,29,Far (16+ mi),Non-Travel,2,16,11,1,Entry / Associate
+2020,44,36-45,Male,Single,3,Bachelor,Medical,1,Near (1-5 mi),Travel_Rarely,6,6,8,1,Entry / Associate
+2021,21,18-25,Male,Single,1,Below College,Medical,5,Near (1-5 mi),Travel_Rarely,1,2,11,1,Entry / Associate
+2022,39,36-45,Male,Single,3,Bachelor,Life Sciences,9,Moderate (6-15 mi),Non-Travel,2,21,5,5,Director / Executive
+2023,23,18-25,Male,Married,3,Bachelor,Marketing,9,Moderate (6-15 mi),Travel_Frequently,1,1,11,1,Entry / Associate
+2024,36,36-45,Female,Married,3,Bachelor,Medical,3,Near (1-5 mi),Travel_Rarely,0,10,10,3,Senior
+2025,36,36-45,Female,Divorced,2,College,Life Sciences,4,Near (1-5 mi),Travel_Frequently,7,18,6,2,Mid-Level
+2026,56,56+,Male,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Non-Travel,1,13,3,2,Mid-Level
+2027,29,26-35,Male,Married,4,Master,Medical,1,Near (1-5 mi),Travel_Rarely,9,4,8,1,Entry / Associate
+2031,42,36-45,Male,Married,3,Bachelor,Life Sciences,2,Near (1-5 mi),Travel_Rarely,5,24,5,5,Director / Executive
+2032,56,56+,Male,Married,2,College,Technical Degree,7,Moderate (6-15 mi),Travel_Rarely,8,14,4,1,Entry / Associate
+2034,41,36-45,Female,Married,4,Master,Life Sciences,28,Far (16+ mi),Travel_Rarely,0,21,6,4,Manager / Lead
+2035,34,26-35,Female,Married,3,Bachelor,Marketing,28,Far (16+ mi),Travel_Rarely,1,8,10,2,Mid-Level
+2036,36,36-45,Male,Divorced,4,Master,Marketing,15,Moderate (6-15 mi),Non-Travel,1,15,10,2,Mid-Level
+2037,41,36-45,Male,Divorced,3,Bachelor,Life Sciences,3,Near (1-5 mi),Travel_Rarely,2,14,10,2,Mid-Level
+2038,32,26-35,Male,Single,3,Bachelor,Technical Degree,2,Near (1-5 mi),Travel_Rarely,1,4,8,1,Entry / Associate
+2040,35,26-35,Female,Single,4,Master,Life Sciences,26,Far (16+ mi),Travel_Rarely,1,9,1,3,Senior
+2041,38,36-45,Female,Married,2,College,Life Sciences,10,Moderate (6-15 mi),Travel_Rarely,1,10,10,2,Mid-Level
+2044,50,46-55,Male,Divorced,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Frequently,7,12,10,2,Mid-Level
+2045,36,36-45,Female,Married,4,Master,Marketing,11,Moderate (6-15 mi),Travel_Rarely,4,8,10,2,Mid-Level
+2046,45,36-45,Female,Single,3,Bachelor,Life Sciences,20,Far (16+ mi),Travel_Rarely,8,8,10,2,Mid-Level
+2048,40,36-45,Male,Single,4,Master,Life Sciences,2,Near (1-5 mi),Travel_Rarely,2,8,8,1,Entry / Associate
+2049,35,26-35,Male,Married,4,Master,Life Sciences,18,Far (16+ mi),Travel_Frequently,1,10,3,2,Mid-Level
+2051,40,36-45,Female,Married,4,Master,Medical,2,Near (1-5 mi),Travel_Rarely,2,20,8,1,Entry / Associate
+2052,35,26-35,Female,Married,4,Master,Life Sciences,1,Near (1-5 mi),Travel_Rarely,1,4,8,1,Entry / Associate
+2053,29,26-35,Male,Married,2,College,Other,13,Moderate (6-15 mi),Travel_Rarely,4,10,4,2,Mid-Level
+2054,29,26-35,Female,Single,4,Master,Medical,28,Far (16+ mi),Travel_Rarely,1,5,8,1,Entry / Associate
+2055,50,46-55,Male,Divorced,3,Bachelor,Marketing,28,Far (16+ mi),Travel_Rarely,4,20,10,3,Senior
+2056,39,36-45,Female,Married,1,Below College,Marketing,24,Far (16+ mi),Travel_Rarely,0,21,10,4,Manager / Lead
+2057,31,26-35,Male,Single,3,Bachelor,Medical,5,Near (1-5 mi),Non-Travel,0,10,6,2,Mid-Level
+2060,26,26-35,Female,Single,3,Bachelor,Other,5,Near (1-5 mi),Travel_Rarely,0,5,11,1,Entry / Associate
+2061,36,36-45,Male,Married,2,College,Medical,23,Far (16+ mi),Travel_Frequently,4,17,4,2,Mid-Level
+2062,39,36-45,Male,Married,1,Below College,Medical,6,Moderate (6-15 mi),Travel_Rarely,4,9,3,3,Senior
+2064,27,26-35,Male,Married,3,Bachelor,Life Sciences,4,Near (1-5 mi),Travel_Rarely,1,6,6,2,Mid-Level
+2065,49,46-55,Male,Married,3,Bachelor,Medical,2,Near (1-5 mi),Travel_Frequently,2,17,10,2,Mid-Level
+2068,34,26-35,Male,Married,3,Bachelor,Medical,8,Moderate (6-15 mi),Travel_Rarely,2,6,4,2,Mid-Level

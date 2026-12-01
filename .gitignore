@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local databases & temp outputs
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+
+# Environment variables / credentials
+.env
+*.pem
+*.key
+
+# Power BI temp / cache (keep .pbix if desired, or track releases)
+*.pbix~

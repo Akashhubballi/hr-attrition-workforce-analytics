@@ -1,0 +1,404 @@
+{
+  "dataset": {
+    "total_employees": 1470,
+    "attrited_employees": 237,
+    "retained_employees": 1233,
+    "attrition_rate_pct": 16.12,
+    "avg_monthly_income": 6502.93,
+    "median_monthly_income": 4919.0,
+    "avg_age": 36.92,
+    "avg_tenure_years": 7.01
+  },
+  "statistical_tests": {
+    "chi_square": [
+      {
+        "feature": "OverTime",
+        "chi2": 87.564,
+        "dof": 1,
+        "p_value": 8.15842372153832e-21,
+        "cramers_v": 0.2427,
+        "significant_0_05": true
+      },
+      {
+        "feature": "JobRole",
+        "chi2": 86.19,
+        "dof": 8,
+        "p_value": 2.752481638050657e-15,
+        "cramers_v": 0.2307,
+        "significant_0_05": true
+      },
+      {
+        "feature": "TenureBand",
+        "chi2": 75.811,
+        "dof": 3,
+        "p_value": 2.427916339759256e-16,
+        "cramers_v": 0.2226,
+        "significant_0_05": true
+      },
+      {
+        "feature": "StockOptionLevel",
+        "chi2": 60.598,
+        "dof": 3,
+        "p_value": 4.379390336108354e-13,
+        "cramers_v": 0.198,
+        "significant_0_05": true
+      },
+      {
+        "feature": "AgeGroup",
+        "chi2": 59.439,
+        "dof": 4,
+        "p_value": 3.805983095136385e-12,
+        "cramers_v": 0.1943,
+        "significant_0_05": true
+      },
+      {
+        "feature": "MaritalStatus",
+        "chi2": 46.164,
+        "dof": 2,
+        "p_value": 9.45551106034083e-11,
+        "cramers_v": 0.1734,
+        "significant_0_05": true
+      },
+      {
+        "feature": "BusinessTravel",
+        "chi2": 24.182,
+        "dof": 2,
+        "p_value": 5.608614476449931e-06,
+        "cramers_v": 0.1229,
+        "significant_0_05": true
+      },
+      {
+        "feature": "EnvironmentSatisfactionLabel",
+        "chi2": 22.504,
+        "dof": 3,
+        "p_value": 5.1234689062894327e-05,
+        "cramers_v": 0.1152,
+        "significant_0_05": true
+      },
+      {
+        "feature": "JobSatisfactionLabel",
+        "chi2": 17.505,
+        "dof": 3,
+        "p_value": 0.0005563004510387556,
+        "cramers_v": 0.0994,
+        "significant_0_05": true
+      },
+      {
+        "feature": "WorkLifeBalanceLabel",
+        "chi2": 16.325,
+        "dof": 3,
+        "p_value": 0.0009725698845348824,
+        "cramers_v": 0.0952,
+        "significant_0_05": true
+      },
+      {
+        "feature": "Department",
+        "chi2": 10.796,
+        "dof": 2,
+        "p_value": 0.004525606574479633,
+        "cramers_v": 0.0774,
+        "significant_0_05": true
+      },
+      {
+        "feature": "Gender",
+        "chi2": 1.117,
+        "dof": 1,
+        "p_value": 0.29057244902890855,
+        "cramers_v": 0.0089,
+        "significant_0_05": false
+      }
+    ],
+    "mann_whitney_u": [
+      {
+        "feature": "TotalWorkingYears",
+        "mean_attrited": 8.24,
+        "median_attrited": 7.0,
+        "mean_retained": 11.86,
+        "median_retained": 10.0,
+        "mann_whitney_u": 100567.0,
+        "p_value": 2.399569364798952e-14,
+        "rank_biserial_r": 0.3117,
+        "significant_0_05": true
+      },
+      {
+        "feature": "MonthlyIncome",
+        "mean_attrited": 4787.09,
+        "median_attrited": 3202.0,
+        "mean_retained": 6832.74,
+        "median_retained": 5204.0,
+        "mann_whitney_u": 100620.5,
+        "p_value": 2.950830917288873e-14,
+        "rank_biserial_r": 0.3113,
+        "significant_0_05": true
+      },
+      {
+        "feature": "YearsAtCompany",
+        "mean_attrited": 5.13,
+        "median_attrited": 3.0,
+        "mean_retained": 7.37,
+        "median_retained": 6.0,
+        "mann_whitney_u": 102582.0,
+        "p_value": 2.916191369956416e-13,
+        "rank_biserial_r": 0.2979,
+        "significant_0_05": true
+      },
+      {
+        "feature": "YearsInCurrentRole",
+        "mean_attrited": 2.9,
+        "median_attrited": 2.0,
+        "mean_retained": 4.48,
+        "median_retained": 3.0,
+        "mann_whitney_u": 105214.0,
+        "p_value": 4.429559530312778e-12,
+        "rank_biserial_r": 0.2799,
+        "significant_0_05": true
+      },
+      {
+        "feature": "YearsWithCurrManager",
+        "mean_attrited": 2.85,
+        "median_attrited": 2.0,
+        "mean_retained": 4.37,
+        "median_retained": 3.0,
+        "mann_whitney_u": 106361.5,
+        "p_value": 1.8067542583144407e-11,
+        "rank_biserial_r": 0.272,
+        "significant_0_05": true
+      },
+      {
+        "feature": "Age",
+        "mean_attrited": 33.61,
+        "median_attrited": 32.0,
+        "mean_retained": 37.56,
+        "median_retained": 36.0,
+        "mann_whitney_u": 106859.0,
+        "p_value": 5.304342075341702e-11,
+        "rank_biserial_r": 0.2686,
+        "significant_0_05": true
+      },
+      {
+        "feature": "OverallSatisfactionScore",
+        "mean_attrited": 2.55,
+        "median_attrited": 2.5,
+        "mean_retained": 2.77,
+        "median_retained": 2.75,
+        "mann_whitney_u": 112592.5,
+        "p_value": 1.5003616640478232e-08,
+        "rank_biserial_r": 0.2294,
+        "significant_0_05": true
+      },
+      {
+        "feature": "DistanceFromHome",
+        "mean_attrited": 10.63,
+        "median_attrited": 9.0,
+        "mean_retained": 8.92,
+        "median_retained": 7.0,
+        "mann_whitney_u": 164225.5,
+        "p_value": 0.0023870470273627984,
+        "rank_biserial_r": -0.124,
+        "significant_0_05": true
+      },
+      {
+        "feature": "YearsSinceLastPromotion",
+        "mean_attrited": 1.95,
+        "median_attrited": 1.0,
+        "mean_retained": 2.23,
+        "median_retained": 1.0,
+        "mann_whitney_u": 134374.0,
+        "p_value": 0.0411791057847264,
+        "rank_biserial_r": 0.0803,
+        "significant_0_05": true
+      },
+      {
+        "feature": "TrainingTimesLastYear",
+        "mean_attrited": 2.62,
+        "median_attrited": 2.0,
+        "mean_retained": 2.83,
+        "median_retained": 3.0,
+        "mann_whitney_u": 134785.5,
+        "p_value": 0.04729570730410349,
+        "rank_biserial_r": 0.0775,
+        "significant_0_05": true
+      },
+      {
+        "feature": "NumCompaniesWorked",
+        "mean_attrited": 2.94,
+        "median_attrited": 1.0,
+        "mean_retained": 2.65,
+        "median_retained": 2.0,
+        "mann_whitney_u": 152929.5,
+        "p_value": 0.24236505088116522,
+        "rank_biserial_r": -0.0467,
+        "significant_0_05": false
+      },
+      {
+        "feature": "PercentSalaryHike",
+        "mean_attrited": 15.1,
+        "median_attrited": 14.0,
+        "mean_retained": 15.23,
+        "median_retained": 14.0,
+        "mann_whitney_u": 140726.5,
+        "p_value": 0.36551461755468617,
+        "rank_biserial_r": 0.0368,
+        "significant_0_05": false
+      }
+    ]
+  },
+  "driver_models": {
+    "logistic_regression_cv_auc": 0.8335,
+    "random_forest_cv_auc": 0.8014,
+    "top_logistic_drivers": [
+      {
+        "feature": "BusinessTravel_Travel_Frequently",
+        "log_odds": 1.5713,
+        "odds_ratio": 4.8128,
+        "abs_log_odds": 1.5713
+      },
+      {
+        "feature": "MaritalStatus_Single",
+        "log_odds": 1.1568,
+        "odds_ratio": 3.1798,
+        "abs_log_odds": 1.1568
+      },
+      {
+        "feature": "JobRole_Laboratory Technician",
+        "log_odds": 1.1562,
+        "odds_ratio": 3.1779,
+        "abs_log_odds": 1.1562
+      },
+      {
+        "feature": "JobRole_Sales Representative",
+        "log_odds": 1.1487,
+        "odds_ratio": 3.1542,
+        "abs_log_odds": 1.1487
+      },
+      {
+        "feature": "JobRole_Human Resources",
+        "log_odds": 0.9196,
+        "odds_ratio": 2.5082,
+        "abs_log_odds": 0.9196
+      },
+      {
+        "feature": "BusinessTravel_Travel_Rarely",
+        "log_odds": 0.8985,
+        "odds_ratio": 2.4559,
+        "abs_log_odds": 0.8985
+      },
+      {
+        "feature": "JobRole_Research Director",
+        "log_odds": -0.7667,
+        "odds_ratio": 0.4645,
+        "abs_log_odds": 0.7667
+      },
+      {
+        "feature": "OverTimeFlag",
+        "log_odds": 0.7555,
+        "odds_ratio": 2.1287,
+        "abs_log_odds": 0.7555
+      },
+      {
+        "feature": "YearsAtCompany",
+        "log_odds": 0.651,
+        "odds_ratio": 1.9174,
+        "abs_log_odds": 0.651
+      },
+      {
+        "feature": "YearsSinceLastPromotion",
+        "log_odds": 0.5199,
+        "odds_ratio": 1.6819,
+        "abs_log_odds": 0.5199
+      },
+      {
+        "feature": "Department_Sales",
+        "log_odds": 0.5103,
+        "odds_ratio": 1.6658,
+        "abs_log_odds": 0.5103
+      },
+      {
+        "feature": "YearsWithCurrManager",
+        "log_odds": -0.4977,
+        "odds_ratio": 0.6079,
+        "abs_log_odds": 0.4977
+      },
+      {
+        "feature": "MaritalStatus_Married",
+        "log_odds": 0.4946,
+        "odds_ratio": 1.6398,
+        "abs_log_odds": 0.4946
+      },
+      {
+        "feature": "YearsInCurrentRole",
+        "log_odds": -0.4825,
+        "odds_ratio": 0.6172,
+        "abs_log_odds": 0.4825
+      },
+      {
+        "feature": "TotalWorkingYears",
+        "log_odds": -0.4075,
+        "odds_ratio": 0.6653,
+        "abs_log_odds": 0.4075
+      }
+    ],
+    "top_rf_drivers": [
+      {
+        "feature": "OverTimeFlag",
+        "importance": 0.0929
+      },
+      {
+        "feature": "MonthlyIncome",
+        "importance": 0.0923
+      },
+      {
+        "feature": "Age",
+        "importance": 0.0703
+      },
+      {
+        "feature": "TotalWorkingYears",
+        "importance": 0.0601
+      },
+      {
+        "feature": "YearsAtCompany",
+        "importance": 0.0525
+      },
+      {
+        "feature": "StockOptionLevel",
+        "importance": 0.0506
+      },
+      {
+        "feature": "DistanceFromHome",
+        "importance": 0.0465
+      },
+      {
+        "feature": "YearsWithCurrManager",
+        "importance": 0.041
+      },
+      {
+        "feature": "JobLevel",
+        "importance": 0.0378
+      },
+      {
+        "feature": "NumCompaniesWorked",
+        "importance": 0.0366
+      },
+      {
+        "feature": "YearsInCurrentRole",
+        "importance": 0.035
+      },
+      {
+        "feature": "EnvironmentSatisfaction",
+        "importance": 0.0349
+      },
+      {
+        "feature": "JobSatisfaction",
+        "importance": 0.0345
+      },
+      {
+        "feature": "PercentSalaryHike",
+        "importance": 0.0344
+      },
+      {
+        "feature": "YearsSinceLastPromotion",
+        "importance": 0.026
+      }
+    ]
+  }
+}

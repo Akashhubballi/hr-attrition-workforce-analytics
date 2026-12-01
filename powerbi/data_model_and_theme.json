@@ -1,0 +1,74 @@
+{
+  "name": "HR Executive Workforce Analytics",
+  "dataColors": [
+    "#1F4E79",
+    "#D95F02",
+    "#2B8CBE",
+    "#E6AB02",
+    "#38A169",
+    "#C0392B",
+    "#6B46C1",
+    "#6C757D"
+  ],
+  "background": "#F7F9FC",
+  "foreground": "#1A202C",
+  "tableAccent": "#1F4E79",
+  "good": "#2F855A",
+  "neutral": "#D69E2E",
+  "bad": "#C0392B",
+  "maximum": "#D95F02",
+  "center": "#F6AD55",
+  "minimum": "#1F4E79",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#CBD5E0" } },
+            "position": "Outer",
+            "preset": "BottomRight"
+          }
+        ],
+        "title": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12,
+            "fontColor": { "solid": { "color": "#1A202C" } }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "fontFamily": "Segoe UI Bold",
+            "fontSize": 26,
+            "color": { "solid": { "color": "#1F4E79" } }
+          }
+        ],
+        "categoryLabels": [
+          {
+            "fontFamily": "Segoe UI",
+            "fontSize": 10,
+            "color": { "solid": { "color": "#4A5568" } }
+          }
+        ]
+      }
+    }
+  }
+}
